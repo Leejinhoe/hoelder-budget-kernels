@@ -1,0 +1,13 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1546.71it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+OP {"step_ms": {"tile 9, warps None": 5.697, "tile None, warps 0": 4.699, "tile None, warps 4": 4.937, "tile None, warps 8": 4.781}, "model": "1.7B", "batch": 1}
+OP {"step_ms": {"tile 9, warps None": 6.019, "tile None, warps 0": 4.994, "tile None, warps 4": 5.148, "tile None, warps 8": 5.081}, "model": "1.7B", "batch": 8}
+OP {"step_ms": {"tile 9, warps None": 7.725, "tile None, warps 0": 6.825, "tile None, warps 4": 6.892, "tile None, warps 8": 6.981}, "model": "1.7B", "batch": 32}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1621.65it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+OP {"step_ms": {"tile 9, warps None": 11.134, "tile None, warps 0": 9.825, "tile None, warps 4": 10.759, "tile None, warps 8": 10.41}, "model": "4B", "batch": 1}
+OP {"step_ms": {"tile 9, warps None": 12.012, "tile None, warps 0": 10.746, "tile None, warps 4": 11.075, "tile None, warps 8": 10.771}, "model": "4B", "batch": 8}
+OP {"step_ms": {"tile 9, warps None": 14.894, "tile None, warps 0": 13.365, "tile None, warps 4": 13.577, "tile None, warps 8": 13.521}, "model": "4B", "batch": 32}
+OP {"done": true}
+__END__

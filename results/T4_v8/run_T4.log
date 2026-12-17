@@ -1,0 +1,44 @@
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+Traceback (most recent call last):
+  File "/content/opt/t1x.py", line 16, in <module>
+    for a,b in((prepw(x),prepw(w)),(prepw(x,Db),prepw(w,Db,2))):
+                ~~~~~^^^
+  File "<string>", line 5, in prepw
+  File "<string>", line 17, in ck
+AssertionError: 1
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00, 42.62it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:16<00:00, 42.62it/s]Fetching 8 files: 100%|██████████| 8/8 [01:30<00:00, 14.51s/it]Fetching 8 files: 100%|██████████| 8/8 [01:30<00:00, 11.25s/it]
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 77834.03 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 692322.53 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 558844.19 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "f492ec155c27fa99"}
+OP {"speed_v8_ms": {"1024": 247.7947, "2048": 519.9069}, "model": "Qwen3-1.7B"}
+OP {"sys": "wb", "model": "Qwen3-1.7B", "gpu": "T4", "all_sha": "d7605eb8816d04d4", "first": ["f2fb415c4bcaa53b", "9ac564b317e37821", "e48a75adaee86c29"]}
+OP {"sys": "wb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "batch 4", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "length 512", "logits_that_differ": 0, "of": 622329856}
+OP {"sys": "wb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1320.00it/s]
+OP {"speed_ms": {"1024": {"wb": 247.7947, "stock": 1588.3012}, "2048": {"wb": 519.9069, "stock": 3839.4016}}, "model": "Qwen3-1.7B", "v8_over_stock": {"1024": 0.156, "2048": 0.1354}}
+OP {"done": true}
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  67%|██████▋   | 6/9 [00:00<00:00, 43.75it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:18<00:00, 43.75it/s]Fetching 9 files:  89%|████████▉ | 8/9 [03:45<00:36, 36.39s/it]Fetching 9 files: 100%|██████████| 9/9 [03:47<00:00, 29.98s/it]Fetching 9 files: 100%|██████████| 9/9 [03:47<00:00, 25.31s/it]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "b3e193ce902cd356"}
+OP {"speed_v8_ms": {"1024": 597.0682, "2048": 1313.2578}, "model": "Qwen3-4B"}
+OP {"sys": "wb", "model": "Qwen3-4B", "gpu": "T4", "all_sha": "dfae63bd44eb9824", "first": ["e9f1aa40fc9bc7fe", "16d2aa5dd3addad3", "df4901174218dd15"]}
+OP {"sys": "wb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "batch 4", "logits_that_differ": 0, "of": 1244659712}
+OP {"sys": "wb", "change": "length 512", "logits_that_differ": 0, "of": 622329856}
+OP {"sys": "wb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1411.54it/s]
+OP {"speed_ms": {"1024": {"wb": 597.0682, "stock": 4368.9736}, "2048": {"wb": 1313.2578, "stock": 9232.226}}, "model": "Qwen3-4B", "v8_over_stock": {"1024": 0.1367, "2048": 0.1422}}
+OP {"done": true}
+__END__

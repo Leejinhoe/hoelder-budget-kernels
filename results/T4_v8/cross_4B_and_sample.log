@@ -1,0 +1,33 @@
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1156.33it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-1.7B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"gpu": "Tesla T4", "uniform_numbers_of_the_gpu_generator": "69710bb673038879", "first_1000": "ce02ef185d65f49f"}
+OP {"test": "follow the L4 tokens with a cache here", "gpu": "Tesla T4", "model": "Qwen3-1.7B", "batch": 8, "log_probs_that_differ": {"T1": 0, "T07": 0}, "log_prob_sha_here": "f4377be93bf9fc12"}
+OP {"test": "sample with CPU random numbers and a cache", "gpu": "Tesla T4", "model": "Qwen3-1.7B", "batch": 8, "tokens_sha": "2164abb30b29581a", "log_prob_sha": "59e6a8db78dad58b", "rescored_here_sha": "59e6a8db78dad58b", "log_probs_that_differ_after_rescoring": 0}
+OP {"done": true}
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1319.93it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"gpu": "Tesla T4", "uniform_numbers_of_the_gpu_generator": "69710bb673038879", "first_1000": "ce02ef185d65f49f"}
+OP {"test": "follow the L4 tokens with a cache here", "gpu": "Tesla T4", "model": "Qwen3-4B", "batch": 8, "log_probs_that_differ": {"T1": 0, "T07": 0}, "log_prob_sha_here": "81696b6108c5e68b"}
+OP {"test": "sample with CPU random numbers and a cache", "gpu": "Tesla T4", "model": "Qwen3-4B", "batch": 8, "tokens_sha": "0b4b6be260a99268", "log_prob_sha": "179472753e198a83", "rescored_here_sha": "179472753e198a83", "log_probs_that_differ_after_rescoring": 0}
+OP {"done": true}
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1332.42it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"test": "written on the L4 with a cache, scored here by a full pass", "gpu": "Tesla T4", "system": "stock", "model": "Qwen3-4B", "tokens": 8192, "tokens_sha": "90ab2341b7e3e475", "log_probs_that_differ": {"T1": 6579, "T07": 5264}, "mean_gap_T1": 0.01302807840524036, "max_gap_T1": 0.37213134765625, "ratio_off_by_10_percent": 252, "log_prob_sha_L4": "edc578269c5af839", "log_prob_sha_here": "badd4973a9880ada", "seconds": 107.1}
+OP {"test": "written on the L4 with a cache, scored here by a full pass", "gpu": "Tesla T4", "system": "hb", "model": "Qwen3-4B", "tokens": 8192, "tokens_sha": "9ebe6abbf082e380", "log_probs_that_differ": {"T1": 0, "T07": 0}, "mean_gap_T1": 0.0, "max_gap_T1": 0.0, "ratio_off_by_10_percent": 0, "log_prob_sha_L4": "81696b6108c5e68b", "log_prob_sha_here": "81696b6108c5e68b", "seconds": 17.3}
+OP {"done": true}
+__END__

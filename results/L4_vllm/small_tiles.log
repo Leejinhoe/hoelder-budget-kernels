@@ -1,0 +1,19 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"model": "1.7B", "clock": "lock900", "rows": 1, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 13.63, "1": 23.23, "3": 14.78, "4": 13.81}, "bits": "all tiles equal"}
+OP {"model": "1.7B", "clock": "lock900", "rows": 8, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 13.69, "1": 23.29, "3": 14.82, "4": 13.88}, "bits": "all tiles equal"}
+OP {"model": "1.7B", "clock": "lock900", "rows": 32, "ms_per_layer_by_tile": [["q,o", 2048, 2048, {"0": 0.0452, "1": 0.0838, "3": 0.0498, "4": 0.046}], ["k,v", 1024, 2048, {"0": 0.0452, "1": 0.0836, "3": 0.0493, "4": 0.0457}], ["gate,up", 6144, 2048, {"0": 0.0458, "1": 0.0845, "3": 0.0629, "4": 0.0483}], ["down", 2048, 6144, {"0": 0.1212, "1": 0.2318, "3": 0.1348, "4": 0.1234}], ["head", 151936, 2048, {"0": 2.7822, "1": 2.8099, "3": 2.7841, "4": 2.7882}]], "ms_per_step_by_tile": {"0": 13.8, "1": 23.41, "3": 15.63, "4": 14.08}, "bits": "all tiles equal"}
+OP {"model": "1.7B", "clock": "lock900", "rows": 64, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 13.99, "1": 23.56, "3": 16.98, "4": 14.78}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "lock900", "rows": 1, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 26.5, "1": 47.54, "3": 29.09, "4": 26.71}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "lock900", "rows": 8, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 26.58, "1": 47.64, "3": 29.5, "4": 26.8}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "lock900", "rows": 32, "ms_per_layer_by_tile": [["q", 4096, 2560, {"0": 0.055, "1": 0.1025, "3": 0.0657, "4": 0.0569}], ["o", 2560, 4096, {"0": 0.0834, "1": 0.1581, "3": 0.0925, "4": 0.0849}], ["k,v", 1024, 2560, {"0": 0.0545, "1": 0.1023, "3": 0.0598, "4": 0.0553}], ["gate,up", 9728, 2560, {"0": 0.1052, "1": 0.2026, "3": 0.1669, "4": 0.1058}], ["down", 2560, 9728, {"0": 0.1929, "1": 0.362, "3": 0.2128, "4": 0.1951}], ["head", 151936, 2560, {"0": 3.4553, "1": 3.4984, "3": 3.4668, "4": 3.4548}]], "ms_per_step_by_tile": {"0": 26.88, "1": 47.86, "3": 33.15, "4": 27.18}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "lock900", "rows": 64, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 27.54, "1": 48.15, "3": 37.03, "4": 28.75}, "bits": "all tiles equal"}
+OP {"model": "1.7B", "clock": "default", "rows": 1, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 7.79, "1": 11.94, "3": 8.22, "4": 7.81}, "bits": "all tiles equal"}
+OP {"model": "1.7B", "clock": "default", "rows": 8, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 8.39, "1": 12.54, "3": 8.4, "4": 8.01}, "bits": "all tiles equal"}
+OP {"model": "1.7B", "clock": "default", "rows": 32, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 8.73, "1": 12.8, "3": 9.04, "4": 8.21}, "bits": "all tiles equal"}
+OP {"model": "1.7B", "clock": "default", "rows": 64, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 8.97, "1": 13.02, "3": 10.08, "4": 8.74}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "default", "rows": 1, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 16.45, "1": 26.23, "3": 16.93, "4": 15.98}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "default", "rows": 8, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 16.6, "1": 26.68, "3": 17.41, "4": 16.45}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "default", "rows": 32, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 17.98, "1": 28.09, "3": 20.88, "4": 17.78}, "bits": "all tiles equal"}
+OP {"model": "4B", "clock": "default", "rows": 64, "ms_per_layer_by_tile": null, "ms_per_step_by_tile": {"0": 20.07, "1": 30.03, "3": 24.26, "4": 19.86}, "bits": "all tiles equal"}
+OP {"done": true}
+__END__

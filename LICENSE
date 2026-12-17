@@ -1,0 +1,8 @@
+Copyright (c) 2026 Jinhoe Lee. All rights reserved.
+
+The source code is made available so that the results of the accompanying paper can be read, checked and
+reproduced. You may download, build and run it for that purpose. No other rights are granted: in
+particular, no licence under any patent or patent application is granted, expressly or by implication.
+
+The CUTLASS headers used by kernels/hb_linear_wide.cu and kernels/hb_linear_cutlass.cu are not part of this
+repository. They are distributed by NVIDIA under the BSD-3-Clause licence, see LICENSE-cutlass.txt.

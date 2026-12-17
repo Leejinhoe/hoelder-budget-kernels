@@ -1,0 +1,30 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+OP {"kernel": "64x128", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "64x128_nocarry", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "64x128_i32", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "64x128_i32x2", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "64x128_i32mix", "info": "16 bytes stack frame, 20 bytes spill stores, 16 bytes spill loads"}
+OP {"kernel": "64x128_i32x2mix", "info": "40 bytes stack frame, 76 bytes spill stores, 56 bytes spill loads"}
+OP {"kernel": "128x128x64", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x128x64_nocarry", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x128x64_i32", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x128x64_i32x2", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x128x64_i32mix", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x128x64_i32x2mix", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x256", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x256_nocarry", "info": "0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads"}
+OP {"kernel": "128x256_i32", "info": "520 bytes stack frame, 1544 bytes spill stores, 1032 bytes spill loads"}
+OP {"kernel": "128x256_i32x2", "info": "520 bytes stack frame, 1544 bytes spill stores, 1040 bytes spill loads"}
+OP {"shape": [2048, 4096, 2560], "clock": "default", "cublas_ms": 0.2623, "ratio": {"cublas": 1.0, "64x128": 1.024, "64x128_nocarry": 0.904, "64x128_i32": 1.032, "64x128_i32mix": 1.026, "128x128x64": 0.946, "128x128x64_nocarry": 0.778, "128x128x64_i32": 1.001, "128x128x64_i32mix": 0.899}, "bits_that_differ": {}}
+OP {"shape": [2048, 1024, 2560], "clock": "default", "cublas_ms": 0.0677, "ratio": {"cublas": 1.0, "64x128": 1.428, "64x128_nocarry": 1.052, "64x128_i32": 1.39, "64x128_i32mix": 1.264, "128x128x64": 1.449, "128x128x64_nocarry": 1.16, "128x128x64_i32": 1.569, "128x128x64_i32mix": 1.375}, "bits_that_differ": {}}
+OP {"shape": [2048, 2560, 4096], "clock": "default", "cublas_ms": 0.2109, "ratio": {"cublas": 1.0, "64x128": 1.243, "64x128_nocarry": 1.088, "64x128_i32": 1.224, "64x128_i32mix": 1.231, "128x128x64": 1.129, "128x128x64_nocarry": 0.929, "128x128x64_i32": 1.186, "128x128x64_i32mix": 1.071}, "bits_that_differ": {}}
+OP {"shape": [2048, 9728, 2560], "clock": "default", "cublas_ms": 0.4269, "ratio": {"cublas": 1.0, "64x128": 1.502, "64x128_nocarry": 1.27, "64x128_i32": 1.455, "64x128_i32mix": 1.453, "128x128x64": 1.397, "128x128x64_nocarry": 1.145, "128x128x64_i32": 1.474, "128x128x64_i32mix": 1.333}, "bits_that_differ": {}}
+OP {"shape": [2048, 2560, 9728], "clock": "default", "cublas_ms": 0.4134, "ratio": {"cublas": 1.0, "64x128": 1.459, "64x128_nocarry": 1.335, "64x128_i32": 1.452, "64x128_i32x2": 1.428, "64x128_i32mix": 1.461, "64x128_i32x2mix": 1.436, "128x128x64": 1.315, "128x128x64_nocarry": 1.065, "128x128x64_i32": 1.374, "128x128x64_i32x2": 1.245, "128x128x64_i32mix": 1.244, "128x128x64_i32x2mix": 1.18, "128x256": 1.533, "128x256_nocarry": 1.228, "128x256_i32": 3.236, "128x256_i32x2": 2.264}, "bits_that_differ": {}}
+OP {"shape": [1024, 151936, 2560], "clock": "default", "cublas_ms": 3.2035, "ratio": {"cublas": 1.0, "64x128": 1.507, "64x128_nocarry": 1.297, "64x128_i32": 1.479, "64x128_i32mix": 1.482, "128x128x64": 1.391, "128x128x64_nocarry": 1.143, "128x128x64_i32": 1.471, "128x128x64_i32mix": 1.331}, "bits_that_differ": {}}
+OP {"shape": [2048, 4096, 2560], "clock": "lock1200", "cublas_ms": 0.2354, "ratio": {"cublas": 1.0, "64x128": 1.262, "64x128_nocarry": 1.104, "64x128_i32": 1.299, "64x128_i32mix": 1.29, "128x128x64": 1.21, "128x128x64_nocarry": 0.966, "128x128x64_i32": 1.311, "128x128x64_i32mix": 1.149}, "bits_that_differ": {}}
+OP {"shape": [2048, 1024, 2560], "clock": "lock1200", "cublas_ms": 0.0796, "ratio": {"cublas": 1.0, "64x128": 1.433, "64x128_nocarry": 1.052, "64x128_i32": 1.418, "64x128_i32mix": 1.264, "128x128x64": 1.45, "128x128x64_nocarry": 1.163, "128x128x64_i32": 1.565, "128x128x64_i32mix": 1.376}, "bits_that_differ": {}}
+OP {"shape": [2048, 2560, 4096], "clock": "lock1200", "cublas_ms": 0.2426, "ratio": {"cublas": 1.0, "64x128": 1.157, "64x128_nocarry": 1.016, "64x128_i32": 1.153, "64x128_i32mix": 1.158, "128x128x64": 1.085, "128x128x64_nocarry": 0.859, "128x128x64_i32": 1.175, "128x128x64_i32mix": 1.026}, "bits_that_differ": {}}
+OP {"shape": [2048, 9728, 2560], "clock": "lock1200", "cublas_ms": 0.4667, "ratio": {"cublas": 1.0, "64x128": 1.494, "64x128_nocarry": 1.241, "64x128_i32": 1.459, "64x128_i32mix": 1.447, "128x128x64": 1.443, "128x128x64_nocarry": 1.151, "128x128x64_i32": 1.565, "128x128x64_i32mix": 1.37}, "bits_that_differ": {}}
+OP {"shape": [2048, 2560, 9728], "clock": "lock1200", "cublas_ms": 0.4399, "ratio": {"cublas": 1.0, "64x128": 1.46, "64x128_nocarry": 1.334, "64x128_i32": 1.475, "64x128_i32x2": 1.451, "64x128_i32mix": 1.475, "64x128_i32x2mix": 1.454, "128x128x64": 1.347, "128x128x64_nocarry": 1.054, "128x128x64_i32": 1.458, "128x128x64_i32x2": 1.286, "128x128x64_i32mix": 1.268, "128x128x64_i32x2mix": 1.194, "128x256": 1.69, "128x256_nocarry": 1.307, "128x256_i32": 3.56, "128x256_i32x2": 2.484}, "bits_that_differ": {}}
+OP {"shape": [1024, 151936, 2560], "clock": "lock1200", "cublas_ms": 3.3771, "ratio": {"cublas": 1.0, "64x128": 1.516, "64x128_nocarry": 1.276, "64x128_i32": 1.503, "64x128_i32mix": 1.503, "128x128x64": 1.453, "128x128x64_nocarry": 1.156, "128x128x64_i32": 1.576, "128x128x64_i32mix": 1.38}, "bits_that_differ": {}}
+OP {"done": true}

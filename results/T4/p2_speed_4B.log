@@ -1,0 +1,10 @@
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1308.58it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1290.42it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 1024], "res": {"stock": {"ms": 4488.1352, "lo": 4207.3764, "hi": 4558.3094, "watt": 65.4, "mJ": 292535.0, "mhz": 720}, "hb": {"ms": 637.8052, "lo": 632.4167, "hi": 642.8727, "watt": 65.9, "mJ": 42056.667, "mhz": 1035}}, "ratio": {"stock": 1.0, "hb": 0.1421}}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 2048], "res": {"stock": {"ms": 9125.9259, "lo": 9038.8991, "hi": 9401.087, "watt": 66.0, "mJ": 602996.0, "mhz": 780}, "hb": {"ms": 1428.9838, "lo": 1411.8875, "hi": 1447.4409, "watt": 66.1, "mJ": 95732.5, "mhz": 938}}, "ratio": {"stock": 1.0, "hb": 0.1566}}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [4, 1024], "res": {"stock": {"ms": 17106.3537, "lo": 16960.7535, "hi": 17230.3592, "watt": 66.5, "mJ": 1137159.0, "mhz": 750}, "hb": {"ms": 3030.1751, "lo": 2943.8211, "hi": 3179.659, "watt": 65.7, "mJ": 199480.0, "mhz": 735}}, "ratio": {"stock": 1.0, "hb": 0.1771}}
+OP {"done": true}

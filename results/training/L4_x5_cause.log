@@ -1,0 +1,10 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 1425.10it/s]
+OP {"balancing_constants": "7b261e5312f08a8b"}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5749.62it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (323118 > 131072). Running this sequence through the model will result in indexing errors
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 1551.15it/s]
+OP {"model": "as used in training", "differ": 140112876, "of": 155582464}
+OP {"model": "+ PyTorch rms_norm", "differ": 123473506}
+OP {"model": "+ the same RoPE table", "differ": 0}

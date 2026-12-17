@@ -1,0 +1,17 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1543.54it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+OP {"questions": {"mmlu": 1425, "arc": 1172}, "ids": "aa3915309c2eb05b", "letters": [362, 425, 356, 422, 468]}
+OP {"task": "fp32", "model": "Qwen3-4B", "mmlu": 0.70596, "arc": 0.88225, "sha": "b53e690f5f889702"}
+OP {"task": "stock_b16", "model": "Qwen3-4B", "mmlu": 0.70386, "arc": 0.87969, "sha": "7ffdef937e063985"}
+OP {"task": "stock_b4", "model": "Qwen3-4B", "mmlu": 0.70386, "arc": 0.87969, "sha": "9a450ceb601c725d"}
+OP {"task": "wb_b16", "model": "Qwen3-4B", "mmlu": 0.70456, "arc": 0.88055, "sha": "c7ff857edadf9ea2"}
+OP {"task": "wb_b4", "model": "Qwen3-4B", "mmlu": 0.70456, "arc": 0.88055, "sha": "c7ff857edadf9ea2"}
+OP {"compare": ["stock_b16", "stock_b4"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 15, "arc": 4}, "scores_changed": 2472, "of": 2597}
+OP {"compare": ["fp32", "stock_b16"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 14, "arc": 4}, "scores_changed": 2597, "of": 2597}
+OP {"compare": ["wb_b16", "wb_b4"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 0, "arc": 0}, "scores_changed": 0, "of": 2597}
+OP {"compare": ["fp32", "wb_b16"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 10, "arc": 5}, "scores_changed": 2597, "of": 2597}
+OP {"compare": ["stock_b16", "wb_b16"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 12, "arc": 5}, "scores_changed": 2534, "of": 2597}
+OP {"done": true}
+__END__

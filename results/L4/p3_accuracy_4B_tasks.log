@@ -1,0 +1,22 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1534.19it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating test split:   0%|          | 0/14042 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 14042/14042 [00:00<00:00, 438422.90 examples/s]
+Generating validation split:   0%|          | 0/1531 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 1531/1531 [00:00<00:00, 323321.05 examples/s]
+Generating dev split:   0%|          | 0/285 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 285/285 [00:00<00:00, 120174.59 examples/s]
+Generating auxiliary_train split:   0%|          | 0/99842 [00:00<?, ? examples/s]Generating auxiliary_train split:  26%|██▌       | 26000/99842 [00:00<00:00, 249799.35 examples/s]Generating auxiliary_train split:  60%|██████    | 60000/99842 [00:00<00:00, 294183.44 examples/s]Generating auxiliary_train split: 100%|██████████| 99842/99842 [00:00<00:00, 361531.48 examples/s]
+Generating train split:   0%|          | 0/1119 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 1119/1119 [00:00<00:00, 154862.78 examples/s]
+Generating test split:   0%|          | 0/1172 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1172/1172 [00:00<00:00, 292254.71 examples/s]
+Generating validation split:   0%|          | 0/299 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 299/299 [00:00<00:00, 117117.75 examples/s]
+OP {"questions": {"mmlu": 1425, "arc": 1172}, "ids": "aa3915309c2eb05b", "letters": [362, 425, 356, 422, 468]}
+OP {"task": "fp32", "model": "Qwen3-4B", "mmlu": 0.70596, "arc": 0.88225, "sha": "b53e690f5f889702"}
+OP {"task": "stock_b16", "model": "Qwen3-4B", "mmlu": 0.70386, "arc": 0.87969, "sha": "7ffdef937e063985"}
+OP {"task": "stock_b4", "model": "Qwen3-4B", "mmlu": 0.70386, "arc": 0.87969, "sha": "9a450ceb601c725d"}
+OP {"compare": ["stock_b16", "stock_b4"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 15, "arc": 4}, "scores_changed": 2472, "of": 2597}
+OP {"compare": ["fp32", "stock_b16"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 14, "arc": 4}, "scores_changed": 2597, "of": 2597}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1616.23it/s]
+OP {"task": "hb_b16", "model": "Qwen3-4B", "mmlu": 0.70175, "arc": 0.88055, "sha": "1af67764809d2b33"}
+OP {"task": "hb_b4", "model": "Qwen3-4B", "mmlu": 0.70175, "arc": 0.88055, "sha": "1af67764809d2b33"}
+OP {"compare": ["hb_b16", "hb_b4"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 0, "arc": 0}, "scores_changed": 0, "of": 2597}
+OP {"compare": ["fp32", "hb_b16"], "model": "Qwen3-4B", "answers_changed": {"mmlu": 21, "arc": 5}, "scores_changed": 2597, "of": 2597}
+OP {"done": true}

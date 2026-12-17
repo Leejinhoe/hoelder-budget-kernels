@@ -1,0 +1,63 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1532.45it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-1.7B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"silu_values": 65536, "bits_that_differ": 255}
+OP {"model": "1.7B", "prompt": [1, 2048], "logits": 311164928, "bits_that_differ": 0, "sha": "bda275670eb6d1a7"}
+OP {"model": "1.7B", "prompt": [4, 1024], "logits": 622329856, "bits_that_differ": 0, "sha": "3e57215f23051518"}
+OP {"model": "1.7B", "prompt": [1, 128], "logits": 19447808, "bits_that_differ": 0, "sha": "83d4cfb24c72fccb"}
+OP {"model": "1.7B", "cached_steps": 70, "batch": 1, "logits": 10635520, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"model": "1.7B", "cached_steps": 70, "batch": 7, "logits": 74448640, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"done": true}
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1474.79it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"silu_values": 65536, "bits_that_differ": 255}
+OP {"model": "4B", "prompt": [1, 2048], "logits": 311164928, "bits_that_differ": 0, "sha": "9c706edf17b18dd6"}
+OP {"model": "4B", "prompt": [4, 1024], "logits": 622329856, "bits_that_differ": 0, "sha": "1558f3fb389bc442"}
+OP {"model": "4B", "prompt": [1, 128], "logits": 19447808, "bits_that_differ": 0, "sha": "3ae8c1429e3c6ed3"}
+OP {"model": "4B", "cached_steps": 70, "batch": 1, "logits": 10635520, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"model": "4B", "cached_steps": 70, "batch": 7, "logits": 74448640, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"done": true}
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1431.26it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "lock900", "size": [1, 1024], "tile": null, "ms": 83.28, "lo": 83.22, "hi": 83.34, "mhz": 900}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "lock900", "size": [1, 2048], "tile": null, "ms": 164.7, "lo": 164.67, "hi": 164.76, "mhz": 900}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "lock900", "size": [4, 1024], "tile": null, "ms": 308.59, "lo": 308.52, "hi": 308.62, "mhz": 900}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "lock900", "size": [1, 4096], "tile": null, "ms": 348.98, "lo": 348.97, "hi": 349.01, "mhz": 900}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "lock900", "batch": 1, "prompt": 512, "tile": null, "ms": 18.09, "lo": 18.089, "hi": 18.093}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "lock900", "batch": 8, "prompt": 512, "tile": null, "ms": 20.458, "lo": 20.454, "hi": 20.465}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "lock900", "batch": 32, "prompt": 512, "tile": null, "ms": 27.618, "lo": 27.614, "hi": 27.648}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "default", "size": [1, 1024], "tile": null, "ms": 64.78, "lo": 63.69, "hi": 69.16, "mhz": 1065}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "default", "size": [1, 2048], "tile": null, "ms": 125.15, "lo": 123.6, "hi": 128.8, "mhz": 1230}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "default", "size": [4, 1024], "tile": null, "ms": 240.84, "lo": 238.02, "hi": 243.72, "mhz": 1200}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "default", "size": [1, 4096], "tile": null, "ms": 268.24, "lo": 267.31, "hi": 270.33, "mhz": 1200}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "default", "batch": 1, "prompt": 512, "tile": null, "ms": 16.645, "lo": 16.644, "hi": 16.667}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "default", "batch": 8, "prompt": 512, "tile": null, "ms": 18.84, "lo": 18.832, "hi": 18.849}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-1.7B", "clock": "default", "batch": 32, "prompt": 512, "tile": null, "ms": 25.897, "lo": 25.886, "hi": 25.899}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1490.87it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "lock900", "size": [1, 1024], "tile": null, "ms": 194.73, "lo": 194.7, "hi": 194.81, "mhz": 900}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "lock900", "size": [1, 2048], "tile": null, "ms": 391.98, "lo": 391.92, "hi": 392.02, "mhz": 900}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "lock900", "size": [4, 1024], "tile": null, "ms": 753.63, "lo": 753.5, "hi": 754.42, "mhz": 900}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "lock900", "size": [1, 4096], "tile": null, "ms": 857.19, "lo": 857.16, "hi": 857.27, "mhz": 900}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-4B", "clock": "lock900", "batch": 1, "prompt": 512, "tile": null, "ms": 39.001, "lo": 39.001, "hi": 39.018}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-4B", "clock": "lock900", "batch": 8, "prompt": 512, "tile": null, "ms": 43.344, "lo": 43.328, "hi": 43.358}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-4B", "clock": "lock900", "batch": 32, "prompt": 512, "tile": null, "ms": 57.716, "lo": 57.711, "hi": 57.721}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "default", "size": [1, 1024], "tile": null, "ms": 161.31, "lo": 153.14, "hi": 170.47, "mhz": 1125}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "default", "size": [1, 2048], "tile": null, "ms": 307.97, "lo": 305.51, "hi": 316.93, "mhz": 1140}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "default", "size": [4, 1024], "tile": null, "ms": 604.38, "lo": 600.29, "hi": 606.14, "mhz": 1185}
+OP {"speed": "read a prompt and give one token", "system": "hb_fused", "model": "Qwen3-4B", "clock": "default", "size": [1, 4096], "tile": null, "ms": 679.8, "lo": 672.05, "hi": 694.16, "mhz": 1155}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-4B", "clock": "default", "batch": 1, "prompt": 512, "tile": null, "ms": 37.029, "lo": 37.029, "hi": 37.033}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-4B", "clock": "default", "batch": 8, "prompt": 512, "tile": null, "ms": 40.345, "lo": 40.344, "hi": 40.355}
+OP {"speed": "one more token per sequence", "system": "hb_fused", "model": "Qwen3-4B", "clock": "default", "batch": 32, "prompt": 512, "tile": null, "ms": 50.748, "lo": 50.708, "hi": 50.78}
+OP {"done": true}
+__END__

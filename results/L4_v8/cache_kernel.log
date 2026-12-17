@@ -1,0 +1,5 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+OP {"test": "one query with a cache against the full causal kernel", "length": 1024, "values": 4194304, "bits_that_differ": 0}
+OP {"test": "one query with a cache against the full causal kernel", "length": 4096, "values": 660480, "bits_that_differ": 0}
+__END__

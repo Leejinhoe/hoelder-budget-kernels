@@ -1,0 +1,9 @@
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"test": "against exact FP64", "values": 7864320, "bits_that_differ": 0, "largest_share_of_the_norm_budget": 0.993495}
+__END__
+

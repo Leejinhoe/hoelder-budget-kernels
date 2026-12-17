@@ -1,0 +1,61 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+OP {"test": "against exact FP64", "values": 34078720, "bits_that_differ": 0, "largest_share_of_the_norm_budget": 0.998274}
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1602.85it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "b3e193ce902cd356"}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 1024], "ms": {"stock": 53.4646, "nocopy": 51.9514, "hb": 71.5222, "wb": 60.1417}, "lohi": {"stock": [53.1213, 53.6161], "nocopy": [51.6967, 52.2042], "hb": [71.4595, 71.5738], "wb": [59.6358, 60.2307]}, "mhz": {"stock": 1395, "nocopy": 1402, "hb": 1410, "wb": 1395}, "watt": {"stock": 387.8, "nocopy": 381.3, "hb": 380.0, "wb": 386.2}, "ratio": {"stock": 1.0, "nocopy": 0.9717, "hb": 1.3377, "wb": 1.1249}, "wb_over_nocopy": 1.1577}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 2048], "ms": {"stock": 105.6814, "nocopy": 103.22, "hb": 135.4151, "wb": 114.7578}, "lohi": {"stock": [105.3744, 105.8002], "nocopy": [102.9725, 103.5199], "hb": [135.2219, 135.6186], "wb": [114.5862, 114.8364]}, "mhz": {"stock": 1380, "nocopy": 1380, "hb": 1395, "wb": 1380}, "watt": {"stock": 414.0, "nocopy": 385.3, "hb": 404.2, "wb": 387.3}, "ratio": {"stock": 1.0, "nocopy": 0.9767, "hb": 1.2814, "wb": 1.0859}, "wb_over_nocopy": 1.1118}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [4, 1024], "ms": {"stock": 195.2452, "nocopy": 190.4474, "hb": 246.7975, "wb": 213.6473}, "lohi": {"stock": [195.1356, 195.3295], "nocopy": [190.2003, 190.7174], "hb": [246.6187, 247.1541], "wb": [213.4761, 213.9427]}, "mhz": {"stock": 1350, "nocopy": 1350, "hb": 1380, "wb": 1350}, "watt": {"stock": 408.1, "nocopy": 416.4, "hb": 387.6, "wb": 412.9}, "ratio": {"stock": 1.0, "nocopy": 0.9754, "hb": 1.264, "wb": 1.0943}, "wb_over_nocopy": 1.1218}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 4096], "ms": {"stock": 216.3947, "nocopy": 211.4574, "hb": 276.732, "wb": 243.0442}, "lohi": {"stock": [216.1917, 216.6589], "nocopy": [211.0835, 211.7013], "hb": [276.4387, 276.8049], "wb": [242.8798, 243.1657]}, "mhz": {"stock": 1350, "nocopy": 1350, "hb": 1372, "wb": 1365}, "watt": {"stock": 406.9, "nocopy": 377.3, "hb": 393.5, "wb": 396.4}, "ratio": {"stock": 1.0, "nocopy": 0.9772, "hb": 1.2788, "wb": 1.1232}, "wb_over_nocopy": 1.1494}
+OP {"parts": "default", "model": "Qwen3-4B", "ms": {"stock": {"linear": 64.2, "attention": 12.67, "lm_head": 5.85}, "hb": {"grid": 5.69, "linear": 86.78, "attention": 12.94, "lm_head": 7.96}, "wb": {"grid": 6.39, "linear": 66.5, "attention": 13.09, "lm_head": 6.31}}}
+OP {"sys": "wb", "model": "Qwen3-4B", "gpu": "A100", "all_sha": "dfae63bd44eb9824", "first": ["e9f1aa40fc9bc7fe", "16d2aa5dd3addad3", "df4901174218dd15"]}
+OP {"sys": "wb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "length 512", "logits_that_differ": 0, "of": 622329856, "percent": 0.0}
+OP {"sys": "wb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "model": "Qwen3-4B", "gpu": "A100", "all_sha": "2665529a3b54756a", "first": ["73f1222cc7b507ef", "8f68f2a0dad94973", "4d5d383fd2361b88"]}
+OP {"sys": "stock", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "batch 1", "logits_that_differ": 1087731190, "of": 1244659712, "percent": 87.392}
+OP {"sys": "stock", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "length 512", "logits_that_differ": 544162482, "of": 622329856, "percent": 87.44}
+OP {"sys": "stock", "change": "length 2048", "logits_that_differ": 1084220108, "of": 1244659712, "percent": 87.11}
+OP {"system": "stock", "model": "Qwen3-4B", "tokens": 131008, "kl": 0.000561, "kl_median_window": 0.000529, "top1_changed": 0.01476, "ppl": 12.9767}
+OP {"system": "hb", "model": "Qwen3-4B", "tokens": 131008, "kl": 0.001132, "kl_median_window": 0.001074, "top1_changed": 0.01754, "ppl": 13.0092, "kl_minus_stock": [0.000506, 0.000628]}
+OP {"system": "wide", "model": "Qwen3-4B", "tokens": 131008, "kl": 0.001155, "kl_median_window": 0.001102, "top1_changed": 0.01803, "ppl": 12.9978, "kl_minus_stock": [0.000533, 0.000643], "kl_minus_hb": [-1.2e-05, 5.8e-05]}
+OP {"system": "wb", "model": "Qwen3-4B", "tokens": 131008, "kl": 0.000757, "kl_median_window": 0.000706, "top1_changed": 0.01611, "ppl": 12.9859, "kl_minus_stock": [0.00016, 0.000241], "kl_minus_hb": [-0.000445, -0.000275]}
+OP {"done": true}
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1515.21it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "f492ec155c27fa99"}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [1, 1024], "ms": {"stock": 25.9939, "nocopy": 25.3195, "hb": 35.8414, "wb": 30.4982}, "lohi": {"stock": [25.8996, 26.2394], "nocopy": [25.2521, 25.3771], "hb": [35.8289, 35.901], "wb": [30.4823, 30.5359]}, "mhz": {"stock": 1410, "nocopy": 1410, "hb": 1410, "wb": 1410}, "watt": {"stock": 368.8, "nocopy": 386.4, "hb": 362.5, "wb": 350.1}, "ratio": {"stock": 1.0, "nocopy": 0.9741, "hb": 1.3788, "wb": 1.1733}, "wb_over_nocopy": 1.2045}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [1, 2048], "ms": {"stock": 50.3174, "nocopy": 49.2278, "hb": 63.534, "wb": 54.2815}, "lohi": {"stock": [50.2018, 50.3791], "nocopy": [49.1394, 49.3333], "hb": [63.5094, 63.5461], "wb": [54.2408, 54.4015]}, "mhz": {"stock": 1395, "nocopy": 1395, "hb": 1410, "wb": 1395}, "watt": {"stock": 384.7, "nocopy": 373.7, "hb": 384.9, "wb": 383.4}, "ratio": {"stock": 1.0, "nocopy": 0.9783, "hb": 1.2627, "wb": 1.0788}, "wb_over_nocopy": 1.1027}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [4, 1024], "ms": {"stock": 92.9283, "nocopy": 91.0487, "hb": 117.3759, "wb": 101.0508}, "lohi": {"stock": [92.7931, 93.1264], "nocopy": [90.9292, 91.1641], "hb": [117.175, 117.5114], "wb": [100.7222, 101.1029]}, "mhz": {"stock": 1380, "nocopy": 1380, "hb": 1395, "wb": 1365}, "watt": {"stock": 385.0, "nocopy": 392.2, "hb": 373.0, "wb": 393.1}, "ratio": {"stock": 1.0, "nocopy": 0.9798, "hb": 1.2631, "wb": 1.0874}, "wb_over_nocopy": 1.1099}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [1, 4096], "ms": {"stock": 102.2051, "nocopy": 100.0878, "hb": 129.1771, "wb": 113.01}, "lohi": {"stock": [102.1236, 102.3751], "nocopy": [99.9893, 100.2883], "hb": [129.0931, 129.3546], "wb": [112.8689, 113.1192]}, "mhz": {"stock": 1380, "nocopy": 1380, "hb": 1395, "wb": 1365}, "watt": {"stock": 382.2, "nocopy": 392.8, "hb": 379.9, "wb": 387.5}, "ratio": {"stock": 1.0, "nocopy": 0.9793, "hb": 1.2639, "wb": 1.1057}, "wb_over_nocopy": 1.1291}
+OP {"parts": "default", "model": "Qwen3-1.7B", "ms": {"stock": {"linear": 29.3, "attention": 5.71, "lm_head": 4.7}, "hb": {"grid": 2.7, "linear": 38.64, "attention": 5.67, "lm_head": 6.43}, "wb": {"grid": 3.38, "linear": 29.64, "attention": 5.68, "lm_head": 5.14}}}
+OP {"sys": "wb", "model": "Qwen3-1.7B", "gpu": "A100", "all_sha": "d7605eb8816d04d4", "first": ["f2fb415c4bcaa53b", "9ac564b317e37821", "e48a75adaee86c29"]}
+OP {"sys": "wb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "length 512", "logits_that_differ": 0, "of": 622329856, "percent": 0.0}
+OP {"sys": "wb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "model": "Qwen3-1.7B", "gpu": "A100", "all_sha": "289758bbee5a6d6f", "first": ["1c667528fccf6138", "c5987264a2ef5599", "c497abe5f1d4f06e"]}
+OP {"sys": "stock", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "batch 1", "logits_that_differ": 1078662333, "of": 1244659712, "percent": 86.663}
+OP {"sys": "stock", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "length 512", "logits_that_differ": 535753052, "of": 622329856, "percent": 86.088}
+OP {"sys": "stock", "change": "length 2048", "logits_that_differ": 1076279584, "of": 1244659712, "percent": 86.472}
+OP {"system": "stock", "model": "Qwen3-1.7B", "tokens": 131008, "kl": 0.000671, "kl_median_window": 0.000665, "top1_changed": 0.01594, "ppl": 16.075}
+OP {"system": "hb", "model": "Qwen3-1.7B", "tokens": 131008, "kl": 0.000952, "kl_median_window": 0.000857, "top1_changed": 0.01681, "ppl": 16.0948, "kl_minus_stock": [0.000199, 0.000426]}
+OP {"system": "wide", "model": "Qwen3-1.7B", "tokens": 131008, "kl": 0.001179, "kl_median_window": 0.001149, "top1_changed": 0.01837, "ppl": 16.0557, "kl_minus_stock": [0.000479, 0.000537], "kl_minus_hb": [6.9e-05, 0.000318]}
+OP {"system": "wb", "model": "Qwen3-1.7B", "tokens": 131008, "kl": 0.000935, "kl_median_window": 0.00089, "top1_changed": 0.0175, "ppl": 16.0927, "kl_minus_stock": [0.000232, 0.000306], "kl_minus_hb": [-0.000132, 4.8e-05]}
+OP {"done": true}
+__END__

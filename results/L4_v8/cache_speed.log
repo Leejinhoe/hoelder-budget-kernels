@@ -1,0 +1,42 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1427.97it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-1.7B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-1.7B", "clock": "default", "batch": 32, "ms": 38.43, "mhz": 2010, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-1.7B", "clock": "default", "batch": 4, "ms": 24.0, "mhz": 2040, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-1.7B", "clock": "lock900", "batch": 32, "ms": 44.66, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-1.7B", "clock": "lock900", "batch": 4, "ms": 24.25, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"system": "stock", "model": "Qwen3-1.7B", "prompts_read_in_batches_of": 1, "tokens_that_differ": 4303, "sequences_that_split": 21, "log_probs_that_differ_T1": 7222}
+OP {"system": "stock", "model": "Qwen3-1.7B", "prompts_read_in_batches_of": 2, "tokens_that_differ": 5389, "sequences_that_split": 27, "log_probs_that_differ_T1": 7496}
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-1.7B", "clock": "default", "batch": 32, "ms": 24.92, "mhz": 1980, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-1.7B", "clock": "default", "batch": 4, "ms": 21.48, "mhz": 1980, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-1.7B", "clock": "lock900", "batch": 32, "ms": 29.69, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-1.7B", "clock": "lock900", "batch": 4, "ms": 22.42, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"system": "hb", "model": "Qwen3-1.7B", "prompts_read_in_batches_of": 1, "tokens_that_differ": 0, "sequences_that_split": 0, "log_probs_that_differ_T1": 0}
+OP {"system": "hb", "model": "Qwen3-1.7B", "prompts_read_in_batches_of": 2, "tokens_that_differ": 0, "sequences_that_split": 0, "log_probs_that_differ_T1": 0}
+OP {"done": true}
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1467.17it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-4B", "clock": "default", "batch": 32, "ms": 65.63, "mhz": 2010, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-4B", "clock": "default", "batch": 4, "ms": 35.99, "mhz": 1800, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-4B", "clock": "lock900", "batch": 32, "ms": 74.01, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "stock_nocopy", "model": "Qwen3-4B", "clock": "lock900", "batch": 4, "ms": 42.06, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"system": "stock", "model": "Qwen3-4B", "prompts_read_in_batches_of": 1, "tokens_that_differ": 4013, "sequences_that_split": 25, "log_probs_that_differ_T1": 7267}
+OP {"system": "stock", "model": "Qwen3-4B", "prompts_read_in_batches_of": 2, "tokens_that_differ": 4139, "sequences_that_split": 25, "log_probs_that_differ_T1": 7327}
+[W1217 04:58:42.878024805 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 109051904 bytes (free: 45219840, total: 23659151360).
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-4B", "clock": "default", "batch": 32, "ms": 50.07, "mhz": 1785, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-4B", "clock": "default", "batch": 4, "ms": 39.96, "mhz": 1725, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-4B", "clock": "lock900", "batch": 32, "ms": 56.59, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"step": "one token per sequence", "system": "hb", "model": "Qwen3-4B", "clock": "lock900", "batch": 4, "ms": 45.59, "mhz": 900, "tokens_that_differ_from_first_run": 0, "log_probs_that_differ_T1": 0}
+OP {"system": "hb", "model": "Qwen3-4B", "prompts_read_in_batches_of": 1, "tokens_that_differ": 0, "sequences_that_split": 0, "log_probs_that_differ_T1": 0}
+OP {"system": "hb", "model": "Qwen3-4B", "prompts_read_in_batches_of": 2, "tokens_that_differ": 0, "sequences_that_split": 0, "log_probs_that_differ_T1": 0}
+OP {"done": true}
+__END__

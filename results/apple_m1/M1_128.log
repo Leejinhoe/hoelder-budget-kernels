@@ -1,0 +1,46 @@
+gpu Apple M1  os Version 26.5.1 (Build 25F80)  L 128
+cos ad2386545e1cd22a
+sin a84e52cca7fcaeb1
+emb f7ffd49d48478e04
+ norm dd2726c98ac359b1
+ grid(fp16) 31ad316edf1be6e9
+ q 56cc73f57f8b3725
+ k 5246d7f6cd9fb62f
+ v b6249f2b507d48fd
+ q_rope 5596662704a8813a
+ k_rope 6c8d97d1a75606b9
+ att e6e10f40e61ef16d
+ x1 9783d0f528575b28
+ gate 0af28dd9934523e4
+ mlp 1785f134d9ff5f76
+layer00 3e2e49fd13dfb304
+layer01 b3d1c0ac29ecd4da
+layer02 6e8cb97a840feb7a
+layer03 4d8ca2417610dcca
+layer04 ddec6100a05006b6
+layer05 1c28a8f66f6691eb
+layer06 2b503a966e59ae75
+layer07 4e196100570081e6
+layer08 04ed5ccb8d39da09
+layer09 de5c2dd62f694c25
+layer10 7f9640b59aca89cf
+layer11 11b76b05432b98bf
+layer12 53d71e54a5e9e81f
+layer13 f454aa387610a2b8
+layer14 fcb075a9afc2d6d7
+layer15 4c5abeb8322013f7
+layer16 72b7b424adfa7e28
+layer17 4c91cb19f7c01ab3
+layer18 4e9c30ae796d0dba
+layer19 c3fde2c0d99b0928
+layer20 472234dacc635278
+layer21 9b3300f9eb4c401e
+layer22 8073de14fd3e489d
+layer23 4901db70a5f629fd
+layer24 63c28e1967184822
+layer25 c5876b4765ad67d6
+layer26 16cf38fd36d7c37b
+layer27 f2c9b5d7102ff592
+final_norm 65ad085f06e82661
+logits 83d4cfb24c72fccb
+count 19447808  wall 23.9 s  gpu 6.0 s  attention 0.7 s

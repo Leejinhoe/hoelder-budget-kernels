@@ -1,0 +1,26 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+OP {"H": 32, "size": [1, 1024], "values": 4194304, "bad": 0, "ms": {"base": 0.1569, "E4": 0.1415, "E24": 0.141, "E234": 0.1404, "E24rev": 0.1396, "E234rev": 0.1401, "flash": 0.1729, "flash_nocopy": 0.118}}
+OP {"H": 32, "size": [1, 2048], "values": 8388608, "bad": 0, "ms": {"base": 0.3713, "E4": 0.3349, "E24": 0.3316, "E234": 0.3281, "E24rev": 0.3273, "E234rev": 0.3275, "flash": 0.3495, "flash_nocopy": 0.2726}}
+OP {"H": 32, "size": [4, 1024], "values": 16777216, "bad": 0, "ms": {"base": 0.4323, "E4": 0.3928, "E24": 0.391, "E234": 0.3901, "E24rev": 0.3885, "E234rev": 0.3902, "flash": 0.4041, "flash_nocopy": 0.262}}
+OP {"H": 32, "size": [1, 4096], "values": 16777216, "bad": 0, "ms": {"base": 1.2839, "E4": 1.1491, "E24": 1.133, "E234": 1.1236, "E24rev": 1.129, "E234rev": 1.1251, "flash": 0.9763, "flash_nocopy": 0.8477}}
+OP {"H": 32, "size": [1, 8192], "values": 33554432, "bad": 0, "ms": {"base": 4.7809, "E4": 4.2678, "E24": 4.1898, "E234": 4.1582, "E24rev": 4.1979, "E234rev": 4.1708, "flash": 3.2135, "flash_nocopy": 2.9613}}
+OP {"H": 16, "size": [1, 1024], "values": 2097152, "bad": 0, "ms": {"base": 0.0796, "E4": 0.0722, "E24": 0.0717, "E234": 0.071, "E24rev": 0.0703, "E234rev": 0.0705, "flash": 0.1238, "flash_nocopy": 0.0782}}
+OP {"H": 16, "size": [1, 2048], "values": 4194304, "bad": 0, "ms": {"base": 0.2069, "E4": 0.1875, "E24": 0.186, "E234": 0.1847, "E24rev": 0.1839, "E234rev": 0.1839, "flash": 0.2142, "flash_nocopy": 0.1669}}
+OP {"H": 16, "size": [4, 1024], "values": 8388608, "bad": 0, "ms": {"base": 0.2346, "E4": 0.2144, "E24": 0.2137, "E234": 0.2128, "E24rev": 0.2118, "E234rev": 0.2127, "flash": 0.2403, "flash_nocopy": 0.1578}}
+OP {"H": 16, "size": [1, 4096], "values": 8388608, "bad": 0, "ms": {"base": 0.6698, "E4": 0.6034, "E24": 0.5936, "E234": 0.5885, "E24rev": 0.5902, "E234rev": 0.5886, "flash": 0.5923, "flash_nocopy": 0.5054}}
+OP {"H": 16, "size": [1, 8192], "values": 16777216, "bad": 0, "ms": {"base": 2.4212, "E4": 2.1642, "E24": 2.1267, "E234": 2.11, "E24rev": 2.1306, "E234rev": 2.1173, "flash": 1.774, "flash_nocopy": 1.6269}}
+OP {"done": true}
+OP seg 0 BRA 684 {'FMUL': 128, 'LOP3': 107, 'SHF': 90, 'IMNMX': 66, 'FADD': 64, 'SHFL': 48, 'IMAD': 31, 'SEL': 30, 'FSEL': 30, 'IADD3': 29, 'LDG': 16, 'ISETP': 10, 'LEA': 9, 'LDGSTS': 9, 'MOV': 4, 'S2R': 2, 'IABS': 2, 'MUFU': 2, 'S2UR': 1, 'ULDC': 1}
+OP seg 5 BAR.SYNC.DEFER_BLOCKING 285 {'FMUL': 64, 'FRND': 64, 'F2FP': 32, 'CS2R': 31, 'LOP3': 18, 'SHFL': 16, 'IADD3': 16, 'SHF': 16, 'STS': 16, 'FFMA': 2, 'LEA': 2, 'IMAD': 2, 'MUFU': 1, 'FADD': 1, 'BSYNC': 1, 'ISETP': 1, 'MOV': 1, 'BAR': 1}
+OP seg 11 BRA 116 {'HMMA': 64, 'LDSM': 32, 'LOP3': 9, 'SHF': 4, 'LEA': 3, 'WARPSYNC': 1, 'IMAD': 1, 'UIADD3': 1, 'BRA': 1}
+OP seg 13 BRA.DIV 171 {'FMUL': 32, 'FSEL': 32, 'FMNMX': 30, 'LOP3': 22, 'ISETP': 19, 'LDS': 16, 'IADD3': 16, 'LEA': 2, 'P2R': 1, 'BRA': 1}
+OP seg 15 BRA 550 {'FADD': 140, 'FFMA': 138, 'FMUL': 74, 'FMNMX': 40, 'FSEL': 36, 'FRND': 34, 'LEA': 28, 'F2FP': 16, 'LOP3': 11, 'SHFL': 11, 'IMAD': 4, 'FSETP': 4, 'SHF': 4, 'MOV': 3, 'P2R': 2, 'ISETP': 2, 'IADD3': 2, 'BRA': 1}
+OP seg 16 BRA.DIV 79 {'FMUL': 32, 'FMNMX': 30, 'LDS': 16, 'BRA': 1}
+OP seg 18 BRA 620 {'FADD': 140, 'FFMA': 138, 'FMUL': 74, 'HMMA': 64, 'FMNMX': 40, 'FRND': 34, 'LEA': 33, 'LDSM': 32, 'F2FP': 16, 'SHFL': 11, 'FSETP': 7, 'LOP3': 7, 'SHF': 6, 'IMAD': 5, 'FSEL': 4, 'MOV': 3, 'IADD3': 2, 'WARPSYNC': 1, 'BSSY': 1, 'UIADD3': 1}
+OP seg 19 BRA 262 {'FMUL': 64, 'FSETP': 64, 'FSEL': 64, 'FFMA': 64, 'ISETP': 2, 'IADD3': 2, 'BSYNC': 1, 'BRA': 1}
+OP seg 20 BAR.SYNC.DEFER_BLOCKING 118 {'HMMA': 64, 'LDSM': 32, 'LOP3': 9, 'SHF': 4, 'LEA': 3, 'WARPSYNC': 2, 'IMAD': 1, 'UIADD3': 1, 'DEPBAR': 1, 'BAR': 1}
+OP seg 24 BRA 259 {'LOP3': 50, 'IADD3': 36, 'SHF': 34, 'FMUL': 32, 'FSETP': 32, 'FSEL': 32, 'LEA': 18, 'STG': 16, 'FFMA': 2, 'MUFU': 1, 'FADD': 1, 'BSYNC': 1, 'BSSY': 1, 'ISETP': 1, 'IMAD': 1, 'BRA': 1}
+OP seg 26 EXIT 248 {'LOP3': 48, 'IADD3': 34, 'FMUL': 32, 'FSETP': 32, 'FSEL': 32, 'SHF': 32, 'LEA': 16, 'STG': 16, 'FFMA': 2, 'MUFU': 1, 'FADD': 1, 'BSYNC': 1, 'EXIT': 1}
+OP seg 28 BRA 514 {'FFMA': 128, 'FADD': 128, 'MOV': 58, 'FMNMX': 36, 'FMUL': 34, 'FRND': 34, 'FSEL': 32, 'LEA': 29, 'CALL': 11, 'LOP3': 11, 'IMAD': 8, 'P2R': 2, 'ISETP': 2, 'BRA': 1}
+OP seg 30 BRA 467 {'FFMA': 128, 'FADD': 128, 'MOV': 58, 'FMNMX': 36, 'FMUL': 34, 'FRND': 34, 'LEA': 29, 'CALL': 11, 'IMAD': 8, 'BRA': 1}
+__END__

@@ -1,0 +1,5 @@
+
+OP {"gpu": "NVIDIA L4", "function": "rsqrtf", "inputs": 4294967296, "sha256": "a652ce1a03e5ef34", "sec": 69.2}
+OP {"gpu": "NVIDIA L4", "function": "expf", "inputs": 4294967296, "sha256": "2838ce1e43aaa7ad", "sec": 69.2}
+OP {"gpu": "NVIDIA L4", "function": "silu_bf16", "inputs": 65536, "sha256": "7f43c941b6e541e2", "not_correctly_rounded": 17, "range_of_those": [-97.0, -89.0], "differs_from_torch": 0}
+OP {"gpu": "NVIDIA L4", "rsqrtf_ulp_from_correct": {"-2": 8, "-1": 2344391, "0": 13143086, "1": 1289731}, "scaling_exceptions": 0}

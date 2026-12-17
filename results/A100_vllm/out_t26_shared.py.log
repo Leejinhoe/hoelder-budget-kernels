@@ -1,0 +1,16 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+OP {"test": "shared-head decode kernel against the one-head kernel", "values": 1118208, "bits_that_differ": {"4": 0, "8": 0, "104": 0, "108": 0}}
+OP {"H": 16, "KV": 8, "batch": 1, "position": 512, "ms": {"one head": 0.0195, "shared, 4 warps": 0.0311, "shared, 8 warps": 0.0247, "tensor cores, 4 warps": 0.0237, "tensor cores, 8 warps": 0.0201}}
+OP {"H": 16, "KV": 8, "batch": 1, "position": 600, "ms": {"one head": 0.0232, "shared, 4 warps": 0.0328, "shared, 8 warps": 0.0257, "tensor cores, 4 warps": 0.0273, "tensor cores, 8 warps": 0.0229}}
+OP {"H": 16, "KV": 8, "batch": 8, "position": 512, "ms": {"one head": 0.028, "shared, 4 warps": 0.0366, "shared, 8 warps": 0.0323, "tensor cores, 4 warps": 0.0305, "tensor cores, 8 warps": 0.0276}}
+OP {"H": 16, "KV": 8, "batch": 8, "position": 600, "ms": {"one head": 0.0325, "shared, 4 warps": 0.0373, "shared, 8 warps": 0.0331, "tensor cores, 4 warps": 0.0331, "tensor cores, 8 warps": 0.0302}}
+OP {"H": 16, "KV": 8, "batch": 32, "position": 512, "ms": {"one head": 0.0813, "shared, 4 warps": 0.0883, "shared, 8 warps": 0.0822, "tensor cores, 4 warps": 0.0672, "tensor cores, 8 warps": 0.0742}}
+OP {"H": 16, "KV": 8, "batch": 32, "position": 600, "ms": {"one head": 0.0832, "shared, 4 warps": 0.0837, "shared, 8 warps": 0.0855, "tensor cores, 4 warps": 0.0727, "tensor cores, 8 warps": 0.0822}}
+OP {"H": 32, "KV": 8, "batch": 1, "position": 512, "ms": {"one head": 0.0158, "shared, 4 warps": 0.0353, "shared, 8 warps": 0.0268, "tensor cores, 4 warps": 0.0239, "tensor cores, 8 warps": 0.0205}}
+OP {"H": 32, "KV": 8, "batch": 1, "position": 600, "ms": {"one head": 0.0188, "shared, 4 warps": 0.0366, "shared, 8 warps": 0.0277, "tensor cores, 4 warps": 0.027, "tensor cores, 8 warps": 0.023}}
+OP {"H": 32, "KV": 8, "batch": 8, "position": 512, "ms": {"one head": 0.0355, "shared, 4 warps": 0.04, "shared, 8 warps": 0.034, "tensor cores, 4 warps": 0.0312, "tensor cores, 8 warps": 0.0287}}
+OP {"H": 32, "KV": 8, "batch": 8, "position": 600, "ms": {"one head": 0.0416, "shared, 4 warps": 0.041, "shared, 8 warps": 0.035, "tensor cores, 4 warps": 0.0336, "tensor cores, 8 warps": 0.0313}}
+OP {"H": 32, "KV": 8, "batch": 32, "position": 512, "ms": {"one head": 0.0934, "shared, 4 warps": 0.0991, "shared, 8 warps": 0.0978, "tensor cores, 4 warps": 0.0749, "tensor cores, 8 warps": 0.0873}}
+OP {"H": 32, "KV": 8, "batch": 32, "position": 600, "ms": {"one head": 0.1091, "shared, 4 warps": 0.1021, "shared, 8 warps": 0.1016, "tensor cores, 4 warps": 0.0801, "tensor cores, 8 warps": 0.0947}}
+OP {"done": true}
+__END__

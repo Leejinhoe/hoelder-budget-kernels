@@ -1,0 +1,6 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"again": "0.6B", "size": [1, 1024], "ms": {"stock": 51.5721, "hb": 53.8013}, "ratio": 1.0432}
+OP {"again": "0.6B", "size": [1, 2048], "ms": {"stock": 99.7508, "hb": 105.0477}, "ratio": 1.0531}
+OP {"again": "0.6B", "size": [4, 1024], "ms": {"stock": 185.8198, "hb": 200.6587}, "ratio": 1.0799}
+OP {"again": "0.6B", "size": [1, 4096], "ms": {"stock": 221.3616, "hb": 240.1074}, "ratio": 1.0847}
+OP {"done": true}

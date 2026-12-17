@@ -1,0 +1,16 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"test": "shared-head decode kernel against the one-head kernel", "values": 559104, "bits_that_differ": 0}
+OP {"H": 16, "KV": 8, "batch": 1, "position": 512, "ms": {"one head": 0.0235, "shared, 4 warps": 0.0324, "shared, 8 warps": 0.0281}}
+OP {"H": 16, "KV": 8, "batch": 1, "position": 600, "ms": {"one head": 0.0244, "shared, 4 warps": 0.0338, "shared, 8 warps": 0.0294}}
+OP {"H": 16, "KV": 8, "batch": 8, "position": 512, "ms": {"one head": 0.0971, "shared, 4 warps": 0.0899, "shared, 8 warps": 0.1033}}
+OP {"H": 16, "KV": 8, "batch": 8, "position": 600, "ms": {"one head": 0.1057, "shared, 4 warps": 0.0971, "shared, 8 warps": 0.1116}}
+OP {"H": 16, "KV": 8, "batch": 32, "position": 512, "ms": {"one head": 0.3085, "shared, 4 warps": 0.3135, "shared, 8 warps": 0.3152}}
+OP {"H": 16, "KV": 8, "batch": 32, "position": 600, "ms": {"one head": 0.3511, "shared, 4 warps": 0.3612, "shared, 8 warps": 0.3539}}
+OP {"H": 32, "KV": 8, "batch": 1, "position": 512, "ms": {"one head": 0.025, "shared, 4 warps": 0.0563, "shared, 8 warps": 0.0432}}
+OP {"H": 32, "KV": 8, "batch": 1, "position": 600, "ms": {"one head": 0.0261, "shared, 4 warps": 0.0566, "shared, 8 warps": 0.0436}}
+OP {"H": 32, "KV": 8, "batch": 8, "position": 512, "ms": {"one head": 0.127, "shared, 4 warps": 0.0992, "shared, 8 warps": 0.1167}}
+OP {"H": 32, "KV": 8, "batch": 8, "position": 600, "ms": {"one head": 0.1368, "shared, 4 warps": 0.103, "shared, 8 warps": 0.1232}}
+OP {"H": 32, "KV": 8, "batch": 32, "position": 512, "ms": {"one head": 0.4658, "shared, 4 warps": 0.3376, "shared, 8 warps": 0.3242}}
+OP {"H": 32, "KV": 8, "batch": 32, "position": 600, "ms": {"one head": 0.5292, "shared, 4 warps": 0.3767, "shared, 8 warps": 0.3663}}
+OP {"done": true}
+__END__

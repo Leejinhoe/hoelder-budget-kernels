@@ -1,0 +1,36 @@
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  62%|██████▎   | 5/8 [00:00<00:00, 48.27it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:17<00:00, 48.27it/s]Fetching 8 files: 100%|██████████| 8/8 [00:29<00:00,  4.57s/it]Fetching 8 files: 100%|██████████| 8/8 [00:29<00:00,  3.72s/it]
+OP {"balancing_constants": "f492ec155c27fa99"}
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 104241.75 examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 293039.20 examples/s]
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 476419.24 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 783010.67 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 571625.76 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-1.7B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"silu_values": 65536, "bits_that_differ": 255}
+OP {"model": "1.7B", "prompt": [1, 2048], "logits": 311164928, "bits_that_differ": 0, "sha": "bda275670eb6d1a7"}
+OP {"model": "1.7B", "prompt": [4, 1024], "logits": 622329856, "bits_that_differ": 0, "sha": "3e57215f23051518"}
+OP {"model": "1.7B", "prompt": [1, 128], "logits": 19447808, "bits_that_differ": 0, "sha": "83d4cfb24c72fccb"}
+OP {"model": "1.7B", "cached_steps": 70, "batch": 1, "logits": 10635520, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"model": "1.7B", "cached_steps": 70, "batch": 7, "logits": 74448640, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"done": true}
+OP {"compare": "fused path here against the unfused path on the L4: cached steps", "gpu": "Tesla T4", "model": "1.7B", "batch": 8, "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "sha": "f4377be93bf9fc12", "sha_L4": "f4377be93bf9fc12", "seconds": 45.3, "gib": 5.5}
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  56%|█████▌    | 5/9 [00:00<00:00, 44.99it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:18<00:00, 44.99it/s]Fetching 9 files:  89%|████████▉ | 8/9 [02:14<00:20, 20.67s/it]Fetching 9 files: 100%|██████████| 9/9 [02:14<00:00, 14.93s/it]
+OP {"balancing_constants": "b3e193ce902cd356"}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"silu_values": 65536, "bits_that_differ": 255}
+OP {"model": "4B", "prompt": [1, 2048], "logits": 311164928, "bits_that_differ": 0, "sha": "9c706edf17b18dd6"}
+OP {"model": "4B", "prompt": [4, 1024], "logits": 622329856, "bits_that_differ": 0, "sha": "1558f3fb389bc442"}
+OP {"model": "4B", "prompt": [1, 128], "logits": 19447808, "bits_that_differ": 0, "sha": "3ae8c1429e3c6ed3"}
+OP {"model": "4B", "cached_steps": 70, "batch": 1, "logits": 10635520, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"model": "4B", "cached_steps": 70, "batch": 7, "logits": 74448640, "bits_that_differ": 0, "as_graph_bits_that_differ": 0}
+OP {"done": true}
+OP {"compare": "fused path here against the unfused path on the L4: cached steps", "gpu": "Tesla T4", "model": "4B", "batch": 8, "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "sha": "81696b6108c5e68b", "sha_L4": "81696b6108c5e68b", "seconds": 104.2, "gib": 10.5}
+__END__

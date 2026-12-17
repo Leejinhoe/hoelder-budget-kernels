@@ -1,0 +1,5 @@
+OP p1_bits Qwen3-1.7B  rc 0 161 s
+OP p2_speed Qwen3-1.7B DEFONLY=1 rc 0 319 s
+OP p1_bits Qwen3-4B  rc 0 144 s
+OP p2_speed Qwen3-4B DEFONLY=1 rc 0 333 s
+__END2__

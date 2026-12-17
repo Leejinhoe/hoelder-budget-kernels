@@ -1,0 +1,6 @@
+OP p1_bits Qwen3-1.7B  rc 0 362 s
+OP p1_bits Qwen3-4B  rc 0 711 s
+OP p4_generate Qwen3-1.7B NP=8;NT=64 rc 0 217 s
+OP p2_speed Qwen3-1.7B  rc 0 446 s
+OP p2_speed Qwen3-4B  rc 0 403 s
+__END2__

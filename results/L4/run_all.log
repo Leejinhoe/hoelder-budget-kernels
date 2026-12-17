@@ -1,0 +1,11 @@
+OP p1_bits Qwen3-1.7B  rc 0 153 s
+OP p2_speed Qwen3-1.7B  rc 1 16 s
+OP p1_bits Qwen3-4B  rc 0 189 s
+OP p2_speed Qwen3-4B  rc 0 729 s
+OP p2_speed Qwen3-1.7B  rc 0 623 s
+OP p3_accuracy Qwen3-4B PART=kl;NW=64;SUB=0 rc 0 439 s
+OP p3_accuracy Qwen3-4B PART=tasks;PER=25 rc 0 714 s
+OP p4_generate Qwen3-4B  rc 0 701 s
+__END2__
+OP p4_generate Qwen3-1.7B NP=8;NT=64 rc 0 51 s
+__END2__

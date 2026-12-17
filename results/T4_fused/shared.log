@@ -1,0 +1,20 @@
+OP {"test": "shared-head decode kernel against the one-head kernel", "values": 559104, "bits_that_differ": 0}
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1324.69it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-1.7B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"silu_values": 65536, "bits_that_differ": 255}
+OP {"compare": "fused path here against the unfused path on the L4: cached steps", "gpu": "Tesla T4", "model": "1.7B", "batch": 8, "shared_head_warps": 8, "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "sha": "f4377be93bf9fc12", "sha_L4": "f4377be93bf9fc12", "seconds": 47.9, "gib": 5.5}
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1337.14it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"silu_values": 65536, "bits_that_differ": 255}
+OP {"compare": "fused path here against the unfused path on the L4: cached steps", "gpu": "Tesla T4", "model": "4B", "batch": 8, "shared_head_warps": 8, "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "sha": "81696b6108c5e68b", "sha_L4": "81696b6108c5e68b", "seconds": 104.2, "gib": 10.5}
+__END__

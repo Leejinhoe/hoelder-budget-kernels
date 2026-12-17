@@ -1,0 +1,25 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  56%|█████▌    | 5/9 [00:00<00:00, 18.69it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:02<00:00,  2.45it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:27<00:05,  5.61s/it]Fetching 9 files: 100%|██████████| 9/9 [00:27<00:00,  3.11s/it]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"sys": "hb", "model": "Qwen3-4B", "ids": "8ffcee84dd4b684e", "rope": ["2e8d7e3e69efb51a", "f37cfd9616f97377"], "weights": "8b4a1712dc7748fe"}
+OP {"sys": "hb", "all_sha": "5a6e6c5c07113437", "first": ["7141c99a5dcdc2dd", "370c40238151565a", "74237d6019f03445", "5c7795a628813b4a"], "seconds": 49.8}
+OP {"sys": "hb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "length 512", "logits_that_differ": 0, "of": 622329856, "percent": 0.0, "top1_changed": 0, "tokens": 4096, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "pieces": {"rms_norm": "99f5633c7cf86363", "silu": "0aa92f263571ce6a"}}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1521.33it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"sys": "stock", "model": "Qwen3-4B", "ids": "8ffcee84dd4b684e", "rope": ["2e8d7e3e69efb51a", "f37cfd9616f97377"], "weights": "d1a42b38b6bd851c"}
+OP {"sys": "stock", "all_sha": "744b373ff239de73", "first": ["bae36316cdc7d065", "19382d451d602003", "3743e2361ace4041", "5ccae95e1cf2439a"], "seconds": 49.3}
+OP {"sys": "stock", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "stock", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "stock", "change": "batch 1", "logits_that_differ": 1097800814, "of": 1244659712, "percent": 88.201, "top1_changed": 121, "tokens": 8192, "largest_logit_difference": 13.171875, "largest_logprob_difference": 0.7789223809167227}
+OP {"sys": "stock", "change": "length 512", "logits_that_differ": 548698994, "of": 622329856, "percent": 88.169, "top1_changed": 58, "tokens": 4096, "largest_logit_difference": 10.0234375, "largest_logprob_difference": 0.9132722117385343}
+OP {"sys": "stock", "change": "length 2048", "logits_that_differ": 1092737569, "of": 1244659712, "percent": 87.794, "top1_changed": 115, "tokens": 8192, "largest_logit_difference": 16.9375, "largest_logprob_difference": 0.9812893743916433}
+OP {"sys": "stock", "change": "batch 8", "logits_that_differ": 1089688765, "of": 1244659712, "percent": 87.549, "top1_changed": 114, "tokens": 8192, "largest_logit_difference": 14.28125, "largest_logprob_difference": 0.744872171325011}
+OP {"sys": "stock", "pieces": {"rms_norm": "99f5633c7cf86363", "silu": "0aa92f263571ce6a"}}
+OP {"done": true}

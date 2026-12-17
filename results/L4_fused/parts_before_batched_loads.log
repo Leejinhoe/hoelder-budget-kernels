@@ -1,0 +1,25 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1466.80it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+USDT:2026-12-17 08:09:44 79330:79330 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 08:09:44 79330:79330 SyncActivityProfilerHandler.cpp:46] profiler_stop
+OP {"fused_step": "1.7B", "batch": 1, "gpu_ms": 19.42, "parts": {"void hbl::linear<64, 128, 32, 6, 32, 20>(cutla": [113, 16.225], "hbd::dec(unsigned short const*, unsigned short": [28, 1.582], "hbf::ang(unsigned short*, unsigned short const": [57, 0.701], "hbf::sgu(unsigned short const*, unsigned short": [28, 0.497], "hbf::og(unsigned short const*, unsigned short ": [28, 0.261], "hbf::sp(unsigned short const*, unsigned short ": [28, 0.123], "void at::native::reduce_kernel<512, 1, at::nat": [1, 0.017], "void at::native::index_elementwise_kernel<128,": [1, 0.01]}}
+USDT:2026-12-17 08:09:45 79330:79330 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 08:09:45 79330:79330 SyncActivityProfilerHandler.cpp:46] profiler_stop
+OP {"fused_step": "1.7B", "batch": 32, "gpu_ms": 27.38, "parts": {"void hbl::linear<64, 128, 32, 6, 32, 20>(cutla": [113, 16.503], "hbd::dec(unsigned short const*, unsigned short": [28, 9.185], "hbf::ang(unsigned short*, unsigned short const": [57, 0.691], "hbf::sgu(unsigned short const*, unsigned short": [28, 0.502], "hbf::og(unsigned short const*, unsigned short ": [28, 0.27], "hbf::sp(unsigned short const*, unsigned short ": [28, 0.159], "void at::native::reduce_kernel<512, 1, at::nat": [1, 0.065], "void at::native::vectorized_gather_kernel<16, ": [1, 0.004]}}
+OP {"linear_by_tile": "1.7B", "rows": 32, "ms": {"qkv": {"0": 2.39, "1": 2.5, "4": 2.39, "5": 2.39, "7": 2.39, "8": 3.25, "9": 2.41}, "o": {"0": 1.58, "1": 2.4, "4": 1.46, "5": 1.41, "7": 1.41, "8": 1.35, "9": 1.35}, "gu": {"0": 6.54, "1": 6.79, "4": 6.55, "5": 6.6, "7": 6.62, "8": 7.16, "9": 6.62}, "d": {"0": 4.31, "1": 6.55, "4": 4.02, "5": 3.81, "7": 3.74, "8": 3.72, "9": 3.71}}, "gb": {"qkv": 0.47, "o": 0.23, "gu": 1.41, "d": 0.7}}
+OP {"attention_call": "1.7B", "batch": 1, "ms": {"new": 0.041, "old": 0.0408}}
+OP {"attention_call": "1.7B", "batch": 32, "ms": {"new": 0.3198, "old": 0.3197}}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1492.28it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+USDT:2026-12-17 08:09:53 79330:79330 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 08:09:54 79330:79330 SyncActivityProfilerHandler.cpp:46] profiler_stop
+OP {"fused_step": "4B", "batch": 1, "gpu_ms": 41.06, "parts": {"void hbl::linear<64, 128, 32, 6, 32, 20>(cutla": [145, 36.116], "hbd::dec(unsigned short const*, unsigned short": [36, 2.025], "hbf::ang(unsigned short*, unsigned short const": [73, 1.109], "hbf::sgu(unsigned short const*, unsigned short": [36, 1.072], "hbf::og(unsigned short const*, unsigned short ": [36, 0.545], "hbf::sp(unsigned short const*, unsigned short ": [36, 0.166], "void at::native::reduce_kernel<512, 1, at::nat": [1, 0.017], "void at::native::index_elementwise_kernel<128,": [1, 0.01]}}
+USDT:2026-12-17 08:09:57 79330:79330 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 08:09:58 79330:79330 SyncActivityProfilerHandler.cpp:46] profiler_stop
+OP {"fused_step": "4B", "batch": 32, "gpu_ms": 55.49, "parts": {"void hbl::linear<64, 128, 32, 6, 32, 20>(cutla": [145, 37.156], "hbd::dec(unsigned short const*, unsigned short": [36, 15.314], "hbf::ang(unsigned short*, unsigned short const": [73, 1.103], "hbf::sgu(unsigned short const*, unsigned short": [36, 1.058], "hbf::og(unsigned short const*, unsigned short ": [36, 0.568], "hbf::sp(unsigned short const*, unsigned short ": [36, 0.223], "void at::native::reduce_kernel<512, 1, at::nat": [1, 0.064], "void at::native::vectorized_gather_kernel<16, ": [1, 0.004]}}
+OP {"linear_by_tile": "4B", "rows": 32, "ms": {"qkv": {"0": 5.34, "1": 5.53, "4": 5.34, "5": 5.37, "7": 5.38, "8": 5.5, "9": 5.38}, "o": {"0": 3.98, "1": 5.77, "4": 3.86, "5": 3.79, "7": 3.78, "8": 3.78, "9": 3.73}, "gu": {"0": 16.32, "1": 16.64, "4": 16.32, "5": 16.25, "7": 16.28, "8": 17.29, "9": 16.3}, "d": {"0": 9.36, "1": 13.11, "4": 9.17, "5": 8.69, "7": 8.39, "8": 8.4, "9": 8.38}}, "gb": {"qkv": 1.13, "o": 0.75, "gu": 3.59, "d": 1.79}}
+OP {"attention_call": "4B", "batch": 1, "ms": {"new": 0.0413, "old": 0.0411}}
+OP {"attention_call": "4B", "batch": 32, "ms": {"new": 0.4247, "old": 0.4246}}
+OP {"done": true}
+__END__

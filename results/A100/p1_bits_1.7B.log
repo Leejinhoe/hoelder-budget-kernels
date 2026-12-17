@@ -1,0 +1,28 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00, 50.21it/s]Fetching 8 files: 100%|██████████| 8/8 [00:15<00:00,  1.90s/it]
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 115250.07 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 753721.73 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 633026.25 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"sys": "hb", "model": "Qwen3-1.7B", "ids": "8ffcee84dd4b684e", "rope": ["2e8d7e3e69efb51a", "f37cfd9616f97377"], "weights": "1fc5017c55c08a03"}
+OP {"sys": "hb", "all_sha": "2f32edb7625917db", "first": ["133815a5ce503d11", "a02068acd2f1ebec", "a4c7809dc5abc4f7", "0db3d47173526fc6"], "seconds": 43.7}
+OP {"sys": "hb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "length 512", "logits_that_differ": 0, "of": 622329856, "percent": 0.0, "top1_changed": 0, "tokens": 4096, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "hb", "pieces": {"rms_norm": "01c5f5ca458847cd", "silu": "0cfa983343b4ed59"}}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1441.53it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"sys": "stock", "model": "Qwen3-1.7B", "ids": "8ffcee84dd4b684e", "rope": ["2e8d7e3e69efb51a", "f37cfd9616f97377"], "weights": "7d3eb79b41399ffb"}
+OP {"sys": "stock", "all_sha": "289758bbee5a6d6f", "first": ["1c667528fccf6138", "c5987264a2ef5599", "c497abe5f1d4f06e", "cc99df5ad383be81"], "seconds": 43.7}
+OP {"sys": "stock", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "stock", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "stock", "change": "batch 1", "logits_that_differ": 1078662333, "of": 1244659712, "percent": 86.663, "top1_changed": 128, "tokens": 8192, "largest_logit_difference": 2.625, "largest_logprob_difference": 1.4949100520857623}
+OP {"sys": "stock", "change": "length 512", "logits_that_differ": 535753052, "of": 622329856, "percent": 86.088, "top1_changed": 67, "tokens": 4096, "largest_logit_difference": 2.1875, "largest_logprob_difference": 1.1145883103244234}
+OP {"sys": "stock", "change": "length 2048", "logits_that_differ": 1076279584, "of": 1244659712, "percent": 86.472, "top1_changed": 130, "tokens": 8192, "largest_logit_difference": 3.125, "largest_logprob_difference": 1.1145883103244234}
+OP {"sys": "stock", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0, "top1_changed": 0, "tokens": 8192, "largest_logit_difference": 0.0, "largest_logprob_difference": 0.0}
+OP {"sys": "stock", "pieces": {"rms_norm": "01c5f5ca458847cd", "silu": "0cfa983343b4ed59"}}
+OP {"done": true}

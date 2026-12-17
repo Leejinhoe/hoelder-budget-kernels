@@ -1,0 +1,49 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1463.28it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-1.7B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+OP {"generated": "stock", "model": "Qwen3-1.7B", "batch": 32, "tokens_sha": "1a2e66173c053162", "log_prob_sha": "3b4b90b2b4683c03", "ms_per_step": 127.61, "seconds": 35.6, "gib": 10.3}
+OP {"compare": "cached generation (batch 32) against full pass (batch 4, other order)", "system": "stock", "model": "Qwen3-1.7B", "tokens": 8192, "log_probs_that_differ": {"T1": 6769, "T07": 5620}, "max_gap": 1.9285051599144936, "mean_gap_T1": 0.01779592460708189, "sequences_with_a_difference": 32}
+OP {"system": "stock", "model": "Qwen3-1.7B", "logits": 311164928, "logits_that_differ": 283438306, "rescored_log_prob_sha": "7b00e68b951e2205"}
+OP {"compare": "cached generation (batch 32) against full pass (batch 1)", "system": "stock", "model": "Qwen3-1.7B", "tokens": 8192, "log_probs_that_differ": {"T1": 6777, "T07": 5621}, "max_gap": 1.9285051599144936, "mean_gap_T1": 0.01890611591345009, "sequences_with_a_difference": 32}
+OP {"system": "stock", "model": "Qwen3-1.7B", "compare": "cached generation, batch 32 against batch 4", "tokens_that_differ": 0, "sequences_that_split": 0, "of": 32, "ms_per_step_batch4": 25.47}
+OP {"compare": "cached generation, batch 32 against batch 4", "system": "stock", "model": "Qwen3-1.7B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+OP {"generated": "hb", "model": "Qwen3-1.7B", "batch": 32, "tokens_sha": "5846f81927b8eda8", "log_prob_sha": "f4377be93bf9fc12", "ms_per_step": 24.9, "seconds": 8.9, "gib": 10.3}
+OP {"compare": "cached generation (batch 32) against full pass (batch 4, other order)", "system": "hb", "model": "Qwen3-1.7B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+OP {"system": "hb", "model": "Qwen3-1.7B", "logits": 311164928, "logits_that_differ": 0, "rescored_log_prob_sha": "f4377be93bf9fc12"}
+OP {"compare": "cached generation (batch 32) against full pass (batch 1)", "system": "hb", "model": "Qwen3-1.7B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+OP {"system": "hb", "model": "Qwen3-1.7B", "compare": "cached generation, batch 32 against batch 4", "tokens_that_differ": 0, "sequences_that_split": 0, "of": 32, "ms_per_step_batch4": 21.04}
+OP {"compare": "cached generation, batch 32 against batch 4", "system": "hb", "model": "Qwen3-1.7B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+OP {"done": true}
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+OP {"build_decode": 0, "err": "v8/../src/hb_attention.cu(374): warning #177-D: variable \"w\" was declared but never referenced\n  extern \"C\" int hb_attn_only(const uint16_t* Q, uint16_t* O, uint16_t* KO, uint16_t* VO, float4* ST, int H, int Hkv, int L) { const long w = (long)Hkv * L * D;\n                                                                                                                                          ^\n\nRemark: The warnings can be suppressed with \"-diag-suppress <warning-number>\"\n\n"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1536.69it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"model": "Qwen3-4B", "prompts": 32, "prompt_lengths": [68, 30, 61, 39, 115, 60, 46, 73, 108, 64, 64, 68, 71, 61, 56, 98, 57, 61, 32, 69, 67, 49, 59, 44, 978, 1009, 1204, 1360, 627, 715, 1258, 1358], "new_tokens_each": 256}
+[W1217 04:39:03.192203307 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 367001600 bytes (free: 80871424, total: 23659151360).
+[W1217 04:39:13.430318728 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 375390208 bytes (free: 307363840, total: 23659151360).
+[W1217 04:39:22.829902777 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 383778816 bytes (free: 150077440, total: 23659151360).
+[W1217 04:39:32.411677286 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 392167424 bytes (free: 382861312, total: 23659151360).
+[W1217 04:39:41.172795815 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 400556032 bytes (free: 231866368, total: 23659151360).
+[W1217 04:39:51.110503112 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 408944640 bytes (free: 78774272, total: 23659151360).
+[W1217 04:40:01.222335882 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 417333248 bytes (free: 345112576, total: 23659151360).
+OP {"generated": "stock", "model": "Qwen3-4B", "batch": 32, "tokens_sha": "90ab2341b7e3e475", "log_prob_sha": "edc578269c5af839", "ms_per_step": 295.77, "seconds": 80.1, "gib": 16.5}
+OP {"compare": "cached generation (batch 32) against full pass (batch 4, other order)", "system": "stock", "model": "Qwen3-4B", "tokens": 8192, "log_probs_that_differ": {"T1": 6605, "T07": 5249}, "max_gap": 0.7346501350402832, "mean_gap_T1": 0.01334460265263717, "sequences_with_a_difference": 32}
+OP {"system": "stock", "model": "Qwen3-4B", "logits": 311164928, "logits_that_differ": 280513695, "rescored_log_prob_sha": "ffb1eb1aeddb19c1"}
+OP {"compare": "cached generation (batch 32) against full pass (batch 1)", "system": "stock", "model": "Qwen3-4B", "tokens": 8192, "log_probs_that_differ": {"T1": 6640, "T07": 5286}, "max_gap": 0.7565648555755615, "mean_gap_T1": 0.013287237398219544, "sequences_with_a_difference": 32}
+OP {"system": "stock", "model": "Qwen3-4B", "compare": "cached generation, batch 32 against batch 4", "tokens_that_differ": 0, "sequences_that_split": 0, "of": 32, "ms_per_step_batch4": 46.91}
+OP {"compare": "cached generation, batch 32 against batch 4", "system": "stock", "model": "Qwen3-4B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+[W1217 04:42:12.272362583 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 109051904 bytes (free: 45219840, total: 23659151360).
+OP {"generated": "hb", "model": "Qwen3-4B", "batch": 32, "tokens_sha": "9ebe6abbf082e380", "log_prob_sha": "81696b6108c5e68b", "ms_per_step": 50.13, "seconds": 17.3, "gib": 16.5}
+OP {"compare": "cached generation (batch 32) against full pass (batch 4, other order)", "system": "hb", "model": "Qwen3-4B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+OP {"system": "hb", "model": "Qwen3-4B", "logits": 311164928, "logits_that_differ": 0, "rescored_log_prob_sha": "81696b6108c5e68b"}
+OP {"compare": "cached generation (batch 32) against full pass (batch 1)", "system": "hb", "model": "Qwen3-4B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+OP {"system": "hb", "model": "Qwen3-4B", "compare": "cached generation, batch 32 against batch 4", "tokens_that_differ": 0, "sequences_that_split": 0, "of": 32, "ms_per_step_batch4": 40.0}
+OP {"compare": "cached generation, batch 32 against batch 4", "system": "hb", "model": "Qwen3-4B", "tokens": 8192, "log_probs_that_differ": {"T1": 0, "T07": 0}, "max_gap": 0.0, "mean_gap_T1": 0.0, "sequences_with_a_difference": 0}
+OP {"done": true}
+__END__

@@ -1,0 +1,30 @@
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+OP {"test": "against exact FP64", "values": 34078720, "bits_that_differ": 0, "largest_share_of_the_norm_budget": 0.998274}
+OP {"shape": [1024, 4096, 2560], "cublas_ms": 0.1512, "chosen": 0, "ratio": {"cublas": 1.0, "v7": 1.043, "tile0": 0.804, "tile1": 0.788, "tile2": 0.94, "grid7": 0.116, "grid8": 0.118}}
+OP {"shape": [1024, 1024, 2560], "cublas_ms": 0.0373, "chosen": 0, "ratio": {"cublas": 1.0, "v7": 1.453, "tile0": 1.332, "tile1": 1.094, "tile2": 1.984, "grid7": 0.469, "grid8": 0.48}}
+OP {"shape": [1024, 2560, 4096], "cublas_ms": 0.1062, "chosen": 0, "ratio": {"cublas": 1.0, "v7": 1.482, "tile0": 1.099, "tile1": 1.15, "tile2": 1.047, "grid7": 0.164, "grid8": 0.169}}
+OP {"shape": [1024, 9728, 2560], "cublas_ms": 0.2154, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.308, "tile0": 1.309, "tile1": 1.148, "tile2": 1.048, "grid7": 0.082, "grid8": 0.084}}
+OP {"shape": [1024, 2560, 9728], "cublas_ms": 0.2229, "chosen": 1, "ratio": {"cublas": 1.0, "v7": 1.611, "tile0": 1.205, "tile1": 1.237, "tile2": 1.127, "grid7": 0.245, "grid8": 0.349}}
+OP {"shape": [2048, 4096, 2560], "cublas_ms": 0.206, "chosen": 1, "ratio": {"cublas": 1.0, "v7": 1.318, "tile0": 1.163, "tile1": 1.004, "tile2": 1.046, "grid7": 0.084, "grid8": 0.087}}
+OP {"shape": [2048, 1024, 2560], "cublas_ms": 0.0678, "chosen": 0, "ratio": {"cublas": 1.0, "v7": 1.345, "tile0": 1.043, "tile1": 1.17, "tile2": 1.097, "grid7": 0.261, "grid8": 0.267}}
+OP {"shape": [2048, 2560, 4096], "cublas_ms": 0.2111, "chosen": 1, "ratio": {"cublas": 1.0, "v7": 1.233, "tile0": 1.085, "tile1": 0.935, "tile2": 1.046, "grid7": 0.142, "grid8": 0.164}}
+OP {"shape": [2048, 9728, 2560], "cublas_ms": 0.426, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.315, "tile0": 1.265, "tile1": 1.149, "tile2": 1.052, "grid7": 0.041, "grid8": 0.042}}
+OP {"shape": [2048, 2560, 9728], "cublas_ms": 0.409, "chosen": 1, "ratio": {"cublas": 1.0, "v7": 1.468, "tile0": 1.333, "tile1": 1.083, "tile2": 1.224, "grid7": 0.216, "grid8": 0.293}}
+OP {"shape": [4096, 4096, 2560], "cublas_ms": 0.3556, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.328, "tile0": 1.336, "tile1": 1.19, "tile2": 1.057, "grid7": 0.106, "grid8": 0.119}}
+OP {"shape": [4096, 1024, 2560], "cublas_ms": 0.134, "chosen": 0, "ratio": {"cublas": 1.0, "v7": 1.23, "tile0": 0.956, "tile1": 0.919, "tile2": 1.072, "grid7": 0.281, "grid8": 0.314}}
+OP {"shape": [4096, 2560, 4096], "cublas_ms": 0.3421, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.294, "tile0": 1.396, "tile1": 1.169, "tile2": 1.042, "grid7": 0.173, "grid8": 0.188}}
+OP {"shape": [4096, 9728, 2560], "cublas_ms": 0.8476, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.325, "tile0": 1.295, "tile1": 1.158, "tile2": 1.059, "grid7": 0.044, "grid8": 0.05}}
+OP {"shape": [4096, 2560, 9728], "cublas_ms": 0.7815, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.29, "tile0": 1.585, "tile1": 1.155, "tile2": 1.033, "grid7": 0.196, "grid8": 0.261}}
+OP {"shape": [2048, 151936, 2560], "cublas_ms": 6.2813, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.318, "tile0": 1.289, "tile1": 1.149, "tile2": 1.054, "grid7": 0.003, "grid8": 0.003}}
+OP {"shape": [2048, 2048, 2048], "cublas_ms": 0.1094, "chosen": 0, "ratio": {"cublas": 1.0, "v7": 1.131, "tile0": 0.867, "tile1": 0.905, "tile2": 1.074, "grid7": 0.165, "grid8": 0.167}}
+OP {"shape": [2048, 1024, 2048], "cublas_ms": 0.0557, "chosen": 0, "ratio": {"cublas": 1.0, "v7": 1.145, "tile0": 0.962, "tile1": 1.185, "tile2": 1.066, "grid7": 0.321, "grid8": 0.327}}
+OP {"shape": [2048, 6144, 2048], "cublas_ms": 0.2288, "chosen": 2, "ratio": {"cublas": 1.0, "v7": 1.318, "tile0": 1.19, "tile1": 1.16, "tile2": 1.062, "grid7": 0.077, "grid8": 0.079}}
+OP {"shape": [2048, 2048, 6144], "cublas_ms": 0.2541, "chosen": 1, "ratio": {"cublas": 1.0, "v7": 1.416, "tile0": 1.1, "tile1": 1.072, "tile2": 1.243, "grid7": 0.198, "grid8": 0.233}}
+OP {"done": true}
+__END__
+

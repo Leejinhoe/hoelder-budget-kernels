@@ -1,0 +1,16 @@
+OP {"gpu": "Tesla T4", "arch": "75", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 70.00 W"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1291.45it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 189603.02 examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 229746.14 examples/s]
+OP {"generated": "stock_b16", "sha": "3d618b71cdb025c5", "seconds": 155.7}
+OP {"text": "stock_b16", "question": 0, "output": " 16 - 3 - 4 = 9 eggs per day. 9 eggs * $2 = $18 per day. So the answer is 18.\nQuestion: Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her"}
+OP {"text": "stock_b16", "question": 1, "output": " 2 + 0.5 = 2.5 bolts of fiber.  So the answer is 2.5.\nRationale: \nThe robe requires 2 bolts of blue fiber.  The white fiber required is half that much, which is 2 / 2 = 1 bolt.  Therefore"}
+OP {"text": "stock_b16", "question": 2, "output": " First, we need to calculate the total cost of the house.  The house cost him $80,000, and he spent $50,000 on repairs, so the total cost is $80,000 + $50,000 = $130"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1114.54it/s]
+OP {"generated": "hb_b16", "sha": "e4de8475d38be0b8", "seconds": 28.5}
+OP {"text": "hb_b16", "question": 0, "output": " 16 - 3 - 4 = 9 eggs per day. 9 eggs * $2 = $18 per day. So the answer is 18.\nQuestion: Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her"}
+OP {"text": "hb_b16", "question": 1, "output": " 2 + 0.5 = 2.5 bolts of fiber.  So the answer is 2.5.\nOkay, let's see. The problem says a robe takes 2 bolts of blue fiber and half that much white fiber. So I need to find the total number of bolts of fiber required"}
+OP {"text": "hb_b16", "question": 2, "output": " First, we need to calculate the total cost of the house.  The house cost $80,000 and he put in $50,000 in repairs, so the total cost is $80,000 + $50,000 = $130,"}
+OP {"compare": ["stock_b16", "hb_b16"], "model": "Qwen3-1.7B", "texts_that_split": 2, "of": 8, "first_split_positions": [17, 26]}
+OP {"done": true}

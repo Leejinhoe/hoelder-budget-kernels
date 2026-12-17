@@ -1,0 +1,95 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1409.02it/s]
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 86154.00 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 817648.00 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 665650.14 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "f492ec155c27fa99"}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [1, 1024], "ms": {"stock": 96.616, "nocopy": 96.8364, "hb": 101.9081, "wb": 88.294}, "lohi": {"stock": [92.9535, 99.4755], "nocopy": [93.2527, 99.8109], "hb": [98.4398, 104.0985], "wb": [86.9843, 89.5828]}, "mhz": {"stock": 930, "nocopy": 930, "hb": 975, "wb": 1275}, "watt": {"stock": 72.3, "nocopy": 70.0, "hb": 70.5, "wb": 74.2}, "ratio": {"stock": 1.0, "nocopy": 1.0023, "hb": 1.0548, "wb": 0.9139}, "wb_over_nocopy": 0.9118}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [1, 2048], "ms": {"stock": 182.2902, "nocopy": 181.2913, "hb": 187.2528, "wb": 171.1047}, "lohi": {"stock": [179.3772, 191.177], "nocopy": [178.7292, 190.6538], "hb": [184.5386, 196.5807], "wb": [169.5091, 173.6976]}, "mhz": {"stock": 998, "nocopy": 990, "hb": 1080, "wb": 1230}, "watt": {"stock": 73.4, "nocopy": 73.4, "hb": 75.6, "wb": 70.7}, "ratio": {"stock": 1.0, "nocopy": 0.9945, "hb": 1.0272, "wb": 0.9386}, "wb_over_nocopy": 0.9438}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [4, 1024], "ms": {"stock": 357.1298, "nocopy": 350.8775, "hb": 360.0017, "wb": 338.8397}, "lohi": {"stock": [355.1547, 359.0458], "nocopy": [349.653, 352.5863], "hb": [358.1456, 366.1681], "wb": [337.6661, 340.4547]}, "mhz": {"stock": 975, "nocopy": 975, "hb": 1155, "wb": 1200}, "watt": {"stock": 73.6, "nocopy": 68.4, "hb": 72.3, "wb": 70.7}, "ratio": {"stock": 1.0, "nocopy": 0.9825, "hb": 1.008, "wb": 0.9488}, "wb_over_nocopy": 0.9657}
+OP {"model": "Qwen3-1.7B", "clock": "default", "size": [1, 4096], "ms": {"stock": 396.43, "nocopy": 389.808, "hb": 392.8484, "wb": 369.771}, "lohi": {"stock": [388.0163, 398.4021], "nocopy": [381.1345, 392.1344], "hb": [389.9969, 397.0826], "wb": [366.6079, 375.4755]}, "mhz": {"stock": 960, "nocopy": 960, "hb": 1155, "wb": 1170}, "watt": {"stock": 72.3, "nocopy": 73.6, "hb": 73.2, "wb": 71.3}, "ratio": {"stock": 1.0, "nocopy": 0.9833, "hb": 0.991, "wb": 0.9328}, "wb_over_nocopy": 0.9486}
+OP {"parts": "default", "model": "Qwen3-1.7B", "ms": {"stock": {"linear": 109.77, "attention": 14.93, "lm_head": 22.96}, "hb": {"grid": 5.45, "linear": 111.58, "attention": 14.14, "lm_head": 23.44}, "wb": {"grid": 6.18, "linear": 103.73, "attention": 12.95, "lm_head": 19.22}}}
+OP {"model": "Qwen3-1.7B", "clock": "lock900", "size": [1, 1024], "ms": {"stock": 101.2497, "nocopy": 100.0152, "hb": 111.8157, "wb": 124.2329}, "lohi": {"stock": [101.2307, 101.2678], "nocopy": [99.9936, 100.0959], "hb": [111.8102, 111.8846], "wb": [124.2086, 124.2605]}, "mhz": {"stock": 900, "nocopy": 900, "hb": 900, "wb": 900}, "watt": {"stock": 68.1, "nocopy": 69.5, "hb": 66.5, "wb": 54.6}, "ratio": {"stock": 1.0, "nocopy": 0.9878, "hb": 1.1044, "wb": 1.227}, "wb_over_nocopy": 1.2421}
+OP {"model": "Qwen3-1.7B", "clock": "lock900", "size": [1, 2048], "ms": {"stock": 201.505, "nocopy": 199.6671, "hb": 224.4635, "wb": 225.0627}, "lohi": {"stock": [201.471, 201.5345], "nocopy": [199.6254, 199.6883], "hb": [224.4295, 224.7676], "wb": [224.9996, 225.099]}, "mhz": {"stock": 900, "nocopy": 900, "hb": 900, "wb": 900}, "watt": {"stock": 66.6, "nocopy": 67.4, "hb": 62.8, "wb": 58.2}, "ratio": {"stock": 1.0, "nocopy": 0.9909, "hb": 1.1139, "wb": 1.1169}, "wb_over_nocopy": 1.1272}
+OP {"model": "Qwen3-1.7B", "clock": "lock900", "size": [4, 1024], "ms": {"stock": 391.1903, "nocopy": 385.6731, "hb": 447.9061, "wb": 426.492}, "lohi": {"stock": [391.1545, 391.2146], "nocopy": [385.6656, 385.7015], "hb": [447.8543, 447.9107], "wb": [426.48, 426.5248]}, "mhz": {"stock": 900, "nocopy": 900, "hb": 900, "wb": 900}, "watt": {"stock": 69.7, "nocopy": 70.6, "hb": 65.3, "wb": 63.1}, "ratio": {"stock": 1.0, "nocopy": 0.9859, "hb": 1.145, "wb": 1.0902}, "wb_over_nocopy": 1.1058}
+OP {"model": "Qwen3-1.7B", "clock": "lock900", "size": [1, 4096], "ms": {"stock": 426.5982, "nocopy": 421.3551, "hb": 487.3312, "wb": 465.9775}, "lohi": {"stock": [426.4691, 427.033], "nocopy": [421.2735, 421.442], "hb": [487.3086, 487.36], "wb": [465.964, 465.9831]}, "mhz": {"stock": 900, "nocopy": 900, "hb": 900, "wb": 900}, "watt": {"stock": 68.6, "nocopy": 69.2, "hb": 63.7, "wb": 61.6}, "ratio": {"stock": 1.0, "nocopy": 0.9877, "hb": 1.1424, "wb": 1.0923}, "wb_over_nocopy": 1.1059}
+OP {"parts": "lock900", "model": "Qwen3-1.7B", "ms": {"stock": {"linear": 125.91, "attention": 16.99, "lm_head": 25.44}, "hb": {"grid": 6.33, "linear": 139.55, "attention": 17.52, "lm_head": 28.81}, "wb": {"grid": 7.61, "linear": 141.36, "attention": 17.51, "lm_head": 26.6}}}
+OP {"sys": "wb", "model": "Qwen3-1.7B", "gpu": "L4", "all_sha": "d7605eb8816d04d4", "first": ["f2fb415c4bcaa53b", "9ac564b317e37821", "e48a75adaee86c29"]}
+OP {"sys": "wb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "length 512", "logits_that_differ": 0, "of": 622329856, "percent": 0.0}
+OP {"sys": "wb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "model": "Qwen3-1.7B", "gpu": "L4", "all_sha": "c11d20b3f708dc8f", "first": ["3991a941a9577fa6", "c40976ade7648c75", "bd60e568a0bc0e15"]}
+OP {"sys": "stock", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "batch 1", "logits_that_differ": 1079277248, "of": 1244659712, "percent": 86.713}
+OP {"sys": "stock", "change": "batch 8", "logits_that_differ": 1071648294, "of": 1244659712, "percent": 86.1}
+OP {"sys": "stock", "change": "length 512", "logits_that_differ": 538033744, "of": 622329856, "percent": 86.455}
+OP {"sys": "stock", "change": "length 2048", "logits_that_differ": 1079489385, "of": 1244659712, "percent": 86.73}
+OP {"done": true}
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1619.35it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "b3e193ce902cd356"}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 1024], "ms": {"stock": 241.1884, "nocopy": 241.0541, "wb": 199.8999}, "lohi": {"stock": [239.2624, 244.782], "nocopy": [235.9797, 242.5627], "wb": [198.5708, 200.6608]}, "mhz": {"stock": 825, "nocopy": 840, "wb": 1200}, "watt": {"stock": 71.4, "nocopy": 71.7, "wb": 71.8}, "ratio": {"stock": 1.0, "nocopy": 0.9994, "wb": 0.8288}, "wb_over_nocopy": 0.8293}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 2048], "ms": {"stock": 400.384, "nocopy": 391.008, "wb": 385.4755}, "lohi": {"stock": [399.2682, 404.5763], "nocopy": [390.7522, 398.1688], "wb": [384.1905, 393.1654]}, "mhz": {"stock": 1020, "nocopy": 1020, "wb": 1185}, "watt": {"stock": 72.0, "nocopy": 73.0, "wb": 73.1}, "ratio": {"stock": 1.0, "nocopy": 0.9766, "wb": 0.9628}, "wb_over_nocopy": 0.9859}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [4, 1024], "ms": {"stock": 806.0315, "nocopy": 789.8036, "wb": 778.4507}, "lohi": {"stock": [794.6764, 830.9373], "nocopy": [777.4106, 815.5302], "wb": [764.4761, 796.4891]}, "mhz": {"stock": 1035, "nocopy": 1012, "wb": 1200}, "watt": {"stock": 72.4, "nocopy": 71.0, "wb": 72.4}, "ratio": {"stock": 1.0, "nocopy": 0.9799, "wb": 0.9658}, "wb_over_nocopy": 0.9856}
+OP {"model": "Qwen3-4B", "clock": "default", "size": [1, 4096], "ms": {"stock": 865.8393, "nocopy": 848.3904, "wb": 846.702}, "lohi": {"stock": [862.1583, 878.4055], "nocopy": [844.036, 859.0584], "wb": [845.5911, 856.3246]}, "mhz": {"stock": 1042, "nocopy": 1042, "wb": 1215}, "watt": {"stock": 70.6, "nocopy": 72.4, "wb": 72.0}, "ratio": {"stock": 1.0, "nocopy": 0.9798, "wb": 0.9779}, "wb_over_nocopy": 0.998}
+OP {"parts": "default", "model": "Qwen3-4B", "ms": {"stock": {"linear": 261.92, "attention": 33.12, "lm_head": 26.92}, "wb": {"grid": 16.56, "linear": 247.69, "attention": 32.26, "lm_head": 24.63}}}
+OP {"model": "Qwen3-4B", "clock": "lock900", "size": [1, 1024], "ms": {"stock": 232.4791, "nocopy": 231.1655, "wb": 258.564}, "lohi": {"stock": [230.5285, 235.2646], "nocopy": [229.467, 233.8042], "wb": [258.5391, 258.6122]}, "mhz": {"stock": 885, "nocopy": 870, "wb": 900}, "watt": {"stock": 73.2, "nocopy": 68.6, "wb": 58.2}, "ratio": {"stock": 1.0, "nocopy": 0.9943, "wb": 1.1122}, "wb_over_nocopy": 1.1185}
+OP {"model": "Qwen3-4B", "clock": "lock900", "size": [1, 2048], "ms": {"stock": 460.5575, "nocopy": 454.2383, "wb": 495.3545}, "lohi": {"stock": [460.432, 460.5651], "nocopy": [454.2191, 454.3217], "wb": [495.3172, 495.3647]}, "mhz": {"stock": 900, "nocopy": 900, "wb": 900}, "watt": {"stock": 66.4, "nocopy": 67.1, "wb": 61.8}, "ratio": {"stock": 1.0, "nocopy": 0.9863, "wb": 1.0756}, "wb_over_nocopy": 1.0905}
+OP {"model": "Qwen3-4B", "clock": "lock900", "size": [4, 1024], "ms": {"stock": 892.4213, "nocopy": 881.3466, "wb": 963.2594}, "lohi": {"stock": [892.3136, 892.467], "nocopy": [881.333, 881.3769], "wb": [963.2159, 963.2672]}, "mhz": {"stock": 900, "nocopy": 900, "wb": 900}, "watt": {"stock": 67.9, "nocopy": 68.4, "wb": 61.8}, "ratio": {"stock": 1.0, "nocopy": 0.9876, "wb": 1.0794}, "wb_over_nocopy": 1.0929}
+OP {"model": "Qwen3-4B", "clock": "lock900", "size": [1, 4096], "ms": {"stock": 979.6147, "nocopy": 967.9791, "wb": 1066.6174}, "lohi": {"stock": [979.5143, 979.7863], "nocopy": [967.8389, 968.0791], "wb": [1066.5735, 1066.7025]}, "mhz": {"stock": 900, "nocopy": 900, "wb": 900}, "watt": {"stock": 67.9, "nocopy": 65.0, "wb": 63.5}, "ratio": {"stock": 1.0, "nocopy": 0.9881, "wb": 1.0888}, "wb_over_nocopy": 1.1019}
+OP {"parts": "lock900", "model": "Qwen3-4B", "ms": {"stock": {"linear": 314.51, "attention": 39.25, "lm_head": 31.43}, "wb": {"grid": 18.32, "linear": 329.54, "attention": 42.68, "lm_head": 32.65}}}
+OP {"sys": "wb", "model": "Qwen3-4B", "gpu": "L4", "all_sha": "dfae63bd44eb9824", "first": ["e9f1aa40fc9bc7fe", "16d2aa5dd3addad3", "df4901174218dd15"]}
+OP {"sys": "wb", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "batch 1", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+[W1217 03:46:49.169621177 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2489319424 bytes (free: 2391932928, total: 23659151360).
+OP {"sys": "wb", "change": "batch 8", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "wb", "change": "length 512", "logits_that_differ": 0, "of": 622329856, "percent": 0.0}
+OP {"sys": "wb", "change": "length 2048", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "model": "Qwen3-4B", "gpu": "L4", "all_sha": "744b373ff239de73", "first": ["bae36316cdc7d065", "19382d451d602003", "3743e2361ace4041"]}
+OP {"sys": "stock", "change": "repeat", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "order in the batch", "logits_that_differ": 0, "of": 1244659712, "percent": 0.0}
+OP {"sys": "stock", "change": "batch 1", "logits_that_differ": 1097800814, "of": 1244659712, "percent": 88.201}
+OP {"sys": "stock", "change": "batch 8", "logits_that_differ": 1089688765, "of": 1244659712, "percent": 87.549}
+OP {"sys": "stock", "change": "length 512", "logits_that_differ": 548698994, "of": 622329856, "percent": 88.169}
+OP {"sys": "stock", "change": "length 2048", "logits_that_differ": 1092737569, "of": 1244659712, "percent": 87.794}
+OP {"done": true}
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1547.14it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 474033.36 examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 293989.10 examples/s]
+OP {"generated": "v8_b16", "model": "Qwen3-1.7B", "sha": "7b78c23fbab39662", "seconds": 65.6}
+OP {"generated": "v8_b4", "model": "Qwen3-1.7B", "sha": "7b78c23fbab39662", "seconds": 68.3}
+OP {"compare": ["v8_b16", "v8_b4"], "model": "Qwen3-1.7B", "texts_that_split": 0, "of": 32, "first_split_positions": []}
+OP {"compare": ["stock_b16", "stock_b4"], "model": "Qwen3-1.7B", "texts_that_split": 1, "of": 8, "first_split_positions": [0]}
+Traceback (most recent call last):
+  File "/content/opt/v8/t4_gen.py", line 16, in <module>
+    np.savez(f"out/gen8_{TG}.npz",**R); cmpg("v8_b16","v8_b4"); cmpg("stock_b16","stock_b4"); cmpg("stock_b16","v8_b16"); cmpg("hb_b16","v8_b16")
+                                                                                              ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/opt/v8/t4_gen.py", line 14, in cmpg
+    def cmpg(a,b): n=min(len(R[a]),len(R[b])); d=R[a][:n]!=R[b][:n]; f=[int(x.argmax()) for x in d if x.any()]; log(compare=[a,b],model=NAME,texts_that_split=len(f),of=n,first_split_positions=sorted(f))
+                                                 ^^^^^^^^^^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (8,64) (8,128) 
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1499.39it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+OP {"generated": "v8_b16", "model": "Qwen3-4B", "sha": "b111fc0d3a95fdd7", "seconds": 158.7}
+OP {"generated": "v8_b4", "model": "Qwen3-4B", "sha": "b111fc0d3a95fdd7", "seconds": 157.5}
+OP {"compare": ["v8_b16", "v8_b4"], "model": "Qwen3-4B", "texts_that_split": 0, "of": 32, "first_split_positions": []}
+OP {"compare": ["stock_b16", "stock_b4"], "model": "Qwen3-4B", "texts_that_split": 11, "of": 32, "first_split_positions": [0, 8, 11, 17, 54, 71, 73, 75, 83, 92, 97]}
+OP {"compare": ["stock_b16", "v8_b16"], "model": "Qwen3-4B", "texts_that_split": 11, "of": 32, "first_split_positions": [0, 3, 8, 11, 14, 23, 42, 71, 75, 92, 109]}
+OP {"compare": ["hb_b16", "v8_b16"], "model": "Qwen3-4B", "texts_that_split": 19, "of": 32, "first_split_positions": [0, 0, 0, 2, 3, 8, 11, 11, 12, 14, 23, 27, 42, 44, 61, 73, 75, 77, 123]}
+OP {"broken": {"stock_b16": {"replacement_characters": 0, "empty": 0, "few_distinct_tokens": 0}, "v8_b16": {"replacement_characters": 0, "empty": 0, "few_distinct_tokens": 0}}}
+OP {"done": true}
+__END__

@@ -1,0 +1,14 @@
+OP {"gpu": "NVIDIA L4", "arch": "89", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 72.00 W"}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1467.28it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+OP {"reference": "FP32", "windows": 64, "seconds": 156.7}
+OP {"system": "fp32", "model": "Qwen3-4B", "tokens": 131008, "ppl": 12.96404, "kl": 0.0, "top1_changed": 0.0, "next_token_accuracy": 0.521106, "loss_minus_fp32_ci": [0.0, 0.0]}
+OP {"system": "stock", "model": "Qwen3-4B", "tokens": 131008, "ppl": 12.98024, "kl": 0.0005612298399664307, "top1_changed": 0.015449, "next_token_accuracy": 0.520457, "loss_minus_fp32_ci": [0.0007794725489731132, 0.0017229620008628074]}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1550.13it/s]
+OP {"system": "hb", "model": "Qwen3-4B", "tokens": 131008, "ppl": 13.00916, "kl": 0.0011317491036246562, "top1_changed": 0.017541, "next_token_accuracy": 0.520564, "loss_minus_fp32_ci": [0.002949824223920391, 0.004007540497267896], "kl_minus_stock_ci": [0.0005293927110842841, 0.0006148458728760351], "loss_minus_stock_ci": [0.0015741557903242512, 0.002877168481611884]}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1617.69it/s]
+OP {"system": "max", "model": "Qwen3-4B", "tokens": 131008, "ppl": 12.96304, "kl": 0.015197228678676594, "top1_changed": 0.04789, "next_token_accuracy": 0.51977, "loss_minus_fp32_ci": [-0.0025805478096051883, 0.0024744908736223873], "kl_minus_stock_ci": [0.013927194627284917, 0.015419457230432016], "loss_minus_stock_ci": [-0.003808917597886306, 0.0012265471632592932], "kl_minus_hb_ci": [0.013358568130261183, 0.014818336615186898], "windows_kl_above_hb": 64}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1527.24it/s]
+OP {"system": "int8", "model": "Qwen3-4B", "tokens": 131008, "ppl": 13.1269, "kl": 0.05103799058612745, "top1_changed": 0.090765, "next_token_accuracy": 0.516953, "loss_minus_fp32_ci": [0.007655701335480387, 0.01741207714241939], "kl_minus_stock_ci": [0.04853191683875524, 0.05253090738629386], "loss_minus_stock_ci": [0.006474961543819274, 0.016177088950832856], "kl_minus_hb_ci": [0.0480102903134911, 0.051916693719984475], "windows_kl_above_hb": 64}
+OP {"done": true}
