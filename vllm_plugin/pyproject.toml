@@ -1,0 +1,10 @@
+[build-system]
+requires=["setuptools"]
+build-backend="setuptools.build_meta"
+[project]
+name="hbvllm"
+version="0.1"
+[project.entry-points."vllm.general_plugins"]
+hb="hbvllm:register"
+[tool.setuptools]
+packages=["hbvllm"]

@@ -47,8 +47,9 @@ A new GPU generation may not satisfy Assumptions 1 and 3 of the paper (exact ten
 | `kernels/hb_model.cu`, `hb_linear_cutlass.cu` | the earlier kernels with groups of 128 (Table 6) |
 | `constants/` | balancing constants, one file per model, the same on every GPU |
 | `apple_gpu/` | Metal version of the same specification (Apple M1, prompts only) |
+| `vllm_plugin/` | the kernels as a plugin for vLLM 0.35.0, with the scripts that compare it with default and batch-invariant vLLM; see its [README](vllm_plugin/README.md) |
 | `experiments/` | the measurement scripts as they were run; start them from the top folder, e.g. `MODEL=Qwen3-1.7B python experiments/t12_cross.py` |
-| `results/` | logs and arrays of the measurements, by GPU |
+| `results/` | logs and arrays of the measurements, by GPU; `results/vllm_inside*` were measured inside vLLM |
 
 The scripts in `experiments/` are research code. Only their paths were changed for this repository. Some of them read files that
 earlier scripts wrote to `out/`, and the vLLM scripts need vLLM 0.35.0 in its own environment (see `experiments/run_A100_vllm.py`).

@@ -1,0 +1,32 @@
+OP {"start_seconds": 52.3, "vllm": "0.35.0", "torch": "2.14.0+cu130", "gpu": "NVIDIA L4, 580.82.07", "settings": {"dtype": "bfloat16", "max_model_len": "4352", "gpu_memory_utilization": "0.8", "enable_prefix_caching": "False", "max_num_batched_tokens": "8192", "max_num_seqs": "32", "seed": "0"}, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"compare": "generation (batch 32) against its own scoring pass (batch 4, other order)", "tokens": 8192, "log_probs_that_differ": 0, "mean_gap": 0.0, "max_gap": 0.0, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"compare": "scoring pass, batch 4 against batch 1", "tokens": 8192, "log_probs_that_differ": 0, "mean_gap": 0.0, "max_gap": 0.0, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"compare": "generation, batch 32 against batch 4", "sequences_that_split": 0, "of": 32, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"tokens_sha": "0c88837850c8587d", "log_prob_sha": "7953c74ff04168e1", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "default", "size": [1, 1024], "ms": 79.6, "lo": 78.25, "hi": 80.88, "mhz": "1065 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "default", "size": [1, 2048], "ms": 159.6, "lo": 158.04, "hi": 162.41, "mhz": "1125 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "default", "size": [4, 1024], "ms": 308.31, "lo": 304.51, "hi": 309.63, "mhz": "1080 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "default", "size": [1, 4096], "ms": 333.26, "lo": 331.88, "hi": 338.74, "mhz": "1125 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "next token", "clock": "default", "batch": 1, "prompt": 512, "ms": 15.929, "lo": 15.919, "hi": 15.933, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "next token", "clock": "default", "batch": 8, "prompt": 512, "ms": 18.266, "lo": 18.253, "hi": 18.284, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "next token", "clock": "default", "batch": 32, "prompt": 512, "ms": 25.363, "lo": 25.34, "hi": 25.393, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "default", "size": [1, 512], "ms": 4115.1, "lo": 4111.0, "hi": 4116.7, "tokens_sha": ["767920c02f438679"], "mhz": "1890 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "default", "size": [1, 1024], "ms": 4256.6, "lo": 4255.8, "hi": 4257.6, "tokens_sha": ["24e9737a57a7be3b"], "mhz": "1785 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "default", "size": [1, 2048], "ms": 4551.0, "lo": 4549.2, "hi": 4552.5, "tokens_sha": ["ce9113a932055c92"], "mhz": "1815 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "default", "size": [1, 4096], "ms": 5145.1, "lo": 5143.3, "hi": 5147.1, "tokens_sha": ["177005b18d40f411"], "mhz": "1785 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "default", "size": [4, 4096], "ms": 7245.0, "lo": 7241.0, "hi": 7247.7, "tokens_sha": ["9d338a55cfe3dc75"], "mhz": "1635 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"serve": "128 mixed requests, 32 at a time", "clock": "default", "seconds": 32.448, "lo": 32.425, "hi": 32.448, "new_tokens": 19275, "prompt_tokens": 137832, "output_tokens_per_second": 594.0, "tokens_sha": ["0edeb86915f38296"], "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "900", "size": [1, 1024], "ms": 99.74, "lo": 99.57, "hi": 100.32, "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "900", "size": [1, 2048], "ms": 197.87, "lo": 197.6, "hi": 198.13, "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "900", "size": [4, 1024], "ms": 376.71, "lo": 376.48, "hi": 377.6, "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "prompt", "clock": "900", "size": [1, 4096], "ms": 409.84, "lo": 409.68, "hi": 410.12, "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "next token", "clock": "900", "batch": 1, "prompt": 512, "ms": 17.301, "lo": 17.299, "hi": 17.305, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "next token", "clock": "900", "batch": 8, "prompt": 512, "ms": 20.125, "lo": 20.122, "hi": 20.129, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"speed": "next token", "clock": "900", "batch": 32, "prompt": 512, "ms": 27.644, "lo": 27.62, "hi": 27.646, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "900", "size": [1, 512], "ms": 4495.0, "lo": 4494.5, "hi": 4495.1, "tokens_sha": ["767920c02f438679"], "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "900", "size": [1, 1024], "ms": 4750.6, "lo": 4749.9, "hi": 4751.4, "tokens_sha": ["24e9737a57a7be3b"], "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "900", "size": [1, 2048], "ms": 5275.0, "lo": 5274.7, "hi": 5275.5, "tokens_sha": ["ce9113a932055c92"], "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "900", "size": [1, 4096], "ms": 6341.9, "lo": 6341.7, "hi": 6342.3, "tokens_sha": ["177005b18d40f411"], "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"e2e": "prompt and 256 tokens", "clock": "900", "size": [4, 4096], "ms": 7944.9, "lo": 7944.8, "hi": 7952.1, "tokens_sha": ["9d338a55cfe3dc75"], "mhz": "900 MHz", "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"serve": "128 mixed requests, 32 at a time", "clock": "900", "seconds": 36.592, "lo": 36.591, "hi": 36.593, "new_tokens": 19275, "prompt_tokens": 137832, "output_tokens_per_second": 526.8, "tokens_sha": ["0edeb86915f38296"], "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
+OP {"done": true, "system": "vllm_bi_common", "model": "Qwen3-1.7B"}
