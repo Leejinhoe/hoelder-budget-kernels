@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 386" role="img" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif"><title>기존 정수 방식은 INT8 행렬곱을 8~9번 하고, HB는 텐서 코어 행렬곱을 한 번 한다</title>
+<rect x="1" y="1" width="878" height="384" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="28" y="40" font-size="17" fill="#59636e" font-weight="700" text-anchor="start">기존 정수 방식</text>
+<rect x="28" y="88" width="76" height="48" rx="8" fill="#f3f4f6" stroke="#b7bec6" stroke-width="1.5"/>
+<text x="66" y="117" font-size="15" fill="#1f2328" font-weight="400" text-anchor="middle">입력</text>
+<path d="M112 112H137" stroke="#59636e" stroke-width="2" fill="none"/><path d="M135 107L144 112L135 117Z" fill="#59636e"/>
+<rect x="168" y="88" width="40" height="48" rx="6" fill="#f3f4f6" stroke="#b7bec6" stroke-width="1.5"/>
+<rect x="214" y="88" width="40" height="48" rx="6" fill="#f3f4f6" stroke="#b7bec6" stroke-width="1.5"/>
+<rect x="260" y="88" width="40" height="48" rx="6" fill="#f3f4f6" stroke="#b7bec6" stroke-width="1.5"/>
+<text x="234" y="162" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">8비트 조각 3개로 나누기</text>
+<path d="M320 112H345" stroke="#59636e" stroke-width="2" fill="none"/><path d="M343 107L352 112L343 117Z" fill="#59636e"/>
+<rect x="398" y="62" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="432" y="62" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="466" y="62" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="398" y="96" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="432" y="96" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="466" y="96" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="398" y="130" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="432" y="130" width="29" height="29" rx="4" fill="#d5dae0" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="466" y="130" width="29" height="29" rx="4" fill="#ffffff" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="447" y="188" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">INT8 행렬곱 8~9번</text>
+<path d="M542 112H567" stroke="#59636e" stroke-width="2" fill="none"/><path d="M565 107L574 112L565 117Z" fill="#59636e"/>
+<rect x="588" y="86" width="124" height="52" rx="8" fill="#f3f4f6" stroke="#b7bec6" stroke-width="1.5"/>
+<text x="650" y="109" font-size="14" fill="#1f2328" font-weight="400" text-anchor="middle">조각의 합을</text>
+<text x="650" y="128" font-size="14" fill="#1f2328" font-weight="400" text-anchor="middle">다시 합치기</text>
+<path d="M720 112H745" stroke="#59636e" stroke-width="2" fill="none"/><path d="M743 107L752 112L743 117Z" fill="#59636e"/>
+<rect x="764" y="88" width="92" height="48" rx="8" fill="#f3f4f6" stroke="#b7bec6" stroke-width="1.5"/>
+<text x="810" y="117" font-size="15" fill="#1f2328" font-weight="400" text-anchor="middle">같은 비트</text>
+<path d="M28 208H852" stroke="#d1d9e0"/>
+<text x="28" y="240" font-size="17" fill="#0b57b7" font-weight="700" text-anchor="start">HB</text>
+<rect x="28" y="264" width="76" height="48" rx="8" fill="#e8f1fd" stroke="#0b57b7" stroke-width="1.5"/>
+<text x="66" y="293" font-size="15" fill="#1f2328" font-weight="400" text-anchor="middle">입력</text>
+<path d="M112 288H137" stroke="#0b57b7" stroke-width="2" fill="none"/><path d="M135 283L144 288L135 293Z" fill="#0b57b7"/>
+<rect x="152" y="254" width="164" height="68" rx="8" fill="#e8f1fd" stroke="#0b57b7" stroke-width="1.5"/>
+<text x="234" y="281" font-size="14" fill="#1f2328" font-weight="400" text-anchor="middle">벡터의 크기를 재서</text>
+<text x="234" y="302" font-size="14" fill="#1f2328" font-weight="400" text-anchor="middle">한도에 맞는 정수로</text>
+<text x="234" y="344" font-size="14" fill="#0b57b7" font-weight="700" text-anchor="middle">횔더 부등식</text>
+<path d="M324 288H385" stroke="#0b57b7" stroke-width="2" fill="none"/><path d="M383 283L392 288L383 293Z" fill="#0b57b7"/>
+<rect x="398" y="239" width="98" height="98" rx="8" fill="#0b57b7"/>
+<text x="447" y="301" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle">1번</text>
+<text x="447" y="360" font-size="16" fill="#0b57b7" font-weight="700" text-anchor="middle">텐서 코어 행렬곱 1번</text>
+<path d="M502 288H745" stroke="#0b57b7" stroke-width="2" fill="none"/><path d="M743 283L752 288L743 293Z" fill="#0b57b7"/>
+<rect x="764" y="264" width="92" height="48" rx="8" fill="#e8f1fd" stroke="#0b57b7" stroke-width="1.5"/>
+<text x="810" y="293" font-size="15" fill="#1f2328" font-weight="400" text-anchor="middle">같은 비트</text>
+</svg>

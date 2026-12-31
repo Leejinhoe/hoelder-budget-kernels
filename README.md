@@ -50,18 +50,7 @@ FP32는 크기가 2²⁴(16,777,216) 이하인 정수를 **반올림 없이** �
 한도를 넘을 수 없고, GPU가 어떤 순서로 더하든 비트가 같습니다. 정수로 바꿀 때의 반올림도 모든 GPU에서 똑같이 합니다. 선형층의 긴
 벡터는 1,280개 이하의 묶음으로 나누어 묶음마다 한도를 지키며, 이때도 행렬곱은 한 번입니다.
 
-```mermaid
-flowchart TB
-  subgraph S1["기존 정수 방식"]
-    direction LR
-    A1["입력"] --> A2["8비트 조각 3개로<br/>나누기"] --> A3["INT8 행렬곱<br/><b>8~9번</b>"] --> A4["조각의 합을<br/>다시 합치기"] --> A5["같은 비트"]
-  end
-  subgraph S2["HB"]
-    direction LR
-    B1["입력"] --> B2["크기를 재서<br/>한도에 맞는 정수로"] --> B3["텐서 코어 행렬곱<br/><b>1번</b>"] --> B4["같은 비트"]
-  end
-  S1 ~~~ S2
-```
+![기존 정수 방식은 INT8 행렬곱을 8~9번 하고, HB는 텐서 코어 행렬곱을 한 번 합니다](docs/hb_ko.svg)
 
 ### 다른 방법과 무엇이 다를까요?
 
@@ -153,6 +142,7 @@ A new GPU generation may not satisfy Assumptions 1 and 3 of the paper (exact ten
 | `apple_gpu/` | Metal version of the same specification (Apple M1, prompts only) |
 | `vllm_plugin/` | the kernels as a plugin for vLLM 0.35.0, with the kernels for the H100 and the scripts that compare it with default and batch-invariant vLLM; see its [README](vllm_plugin/README.md) |
 | `experiments/` | the measurement scripts as they were run; start them from the top folder, e.g. `MODEL=Qwen3-1.7B python experiments/t12_cross.py` |
+| `docs/` | the figure of the Korean introduction |
 | `results/` | logs and arrays of the measurements, by GPU; `results/vllm_inside*` were measured inside vLLM, `results/bits_8B_14B` compares 8B and 14B on three GPUs |
 
 The scripts in `experiments/` are research code. Only their paths were changed for this repository. Some of them read files that
