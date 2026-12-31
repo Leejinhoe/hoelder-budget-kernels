@@ -7,6 +7,31 @@ The same model with the same input returns the same bits for any batch, input le
 Before each matrix product the input vectors are scaled onto an integer grid, so that by Hölder's inequality no partial sum
 exceeds 2^24. Every FP32 addition inside the product is then exact, and the order of addition has no effect.
 
+## Results on A100, H100 and RTX PRO 6000
+
+Qwen3-8B and 14B inside vLLM 0.35.0 give the same bits on three GPU generations (SHA-256, first 16 digits; logs in
+`results/bits_8B_14B`):
+
+| Model | Output | A100 | H100 | RTX PRO 6000 (Blackwell) |
+|---|---|---|---|---|
+| 8B | 8,192 sampled tokens | `267d04bb5a91ea38` | same | same |
+| 8B | their log-probabilities | `8457a093db4bb7b4` | same | same |
+| 8B | 64 requests × 512 tokens | `a35a70cc1850b802` | same | same |
+| 14B | 8,192 sampled tokens | `667c2b3c19f24697` | same | same |
+| 14B | their log-probabilities | `3e2398134f3c037f` | same | same |
+| 14B | 64 requests × 512 tokens | `5b570f4adc475cf7` | same | same |
+
+Time inside vLLM, default vLLM on the same GPU = 1:
+
+| GPU | Models | Prompt, up to 4,096 tokens | Next token | Prompt and 256 tokens |
+|---|---|---|---|---|
+| H100 | 8B, 14B | 1.07–1.14 | 1.01–1.06 | 1.04–1.12 |
+| A100 | 1.7B, 4B | 0.93–1.16 | 1.03–1.15 | 1.02–1.11 |
+
+Every time is in [`results/vllm_inside_H100/tables.md`](results/vllm_inside_H100/tables.md) and
+[`results/vllm_inside/tables.md`](results/vllm_inside/tables.md). The H100 runs used kernels written for the Hopper
+generation. These kernels and the 8B and 14B constants are not in this repository yet.
+
 ## Check it yourself
 
 You need an NVIDIA GPU (Turing or newer; the paper used a T4, an A100 and an L4), a CUDA toolkit with `nvcc`, and a CUDA build
@@ -31,6 +56,8 @@ Expected hashes (first 16 digits, `expected.json`):
 | Qwen3-1.7B | `83d4cfb24c72fccb` | `bda275670eb6d1a7` | `3e57215f23051518` | `f4377be93bf9fc12` |
 | Qwen3-4B | `3ae8c1429e3c6ed3` | `9c706edf17b18dd6` | `1558f3fb389bc442` | `81696b6108c5e68b` |
 
+Both models also pass on an H100 (`results/H100/verify_1.7B_4B.log`).
+
 A new GPU generation may not satisfy Assumptions 1 and 3 of the paper (exact tensor-core accumulation, and the same values of
 `rsqrtf` and `expf`). `experiments/t1_layer.py` and `experiments/x1_funcs.py` test them.
 
@@ -49,7 +76,7 @@ A new GPU generation may not satisfy Assumptions 1 and 3 of the paper (exact ten
 | `apple_gpu/` | Metal version of the same specification (Apple M1, prompts only) |
 | `vllm_plugin/` | the kernels as a plugin for vLLM 0.35.0, with the scripts that compare it with default and batch-invariant vLLM; see its [README](vllm_plugin/README.md) |
 | `experiments/` | the measurement scripts as they were run; start them from the top folder, e.g. `MODEL=Qwen3-1.7B python experiments/t12_cross.py` |
-| `results/` | logs and arrays of the measurements, by GPU; `results/vllm_inside*` were measured inside vLLM |
+| `results/` | logs and arrays of the measurements, by GPU; `results/vllm_inside*` were measured inside vLLM, `results/bits_8B_14B` compares 8B and 14B on three GPUs |
 
 The scripts in `experiments/` are research code. Only their paths were changed for this repository. Some of them read files that
 earlier scripts wrote to `out/`, and the vLLM scripts need vLLM 0.35.0 in its own environment (see `experiments/run_A100_vllm.py`).

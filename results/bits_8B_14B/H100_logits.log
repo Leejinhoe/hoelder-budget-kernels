@@ -1,0 +1,135 @@
+##### const 14B
+OP {"gpu": "NVIDIA H100 80GB HBM3", "arch": "90", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "620.70.10, 700.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/443 [00:02<21:30,  2.92s/it]
+Loading weights:  18%|█▊        | 81/443 [00:03<00:09, 37.53it/s]
+Loading weights:  28%|██▊       | 126/443 [00:04<00:08, 35.92it/s]
+Loading weights:  34%|███▍      | 152/443 [00:04<00:06, 41.84it/s]
+Loading weights:  39%|███▊      | 171/443 [00:05<00:06, 43.34it/s]
+Loading weights:  42%|████▏     | 185/443 [00:05<00:05, 44.24it/s]
+Loading weights:  44%|████▍     | 196/443 [00:05<00:05, 46.81it/s]
+Loading weights:  47%|████▋     | 206/443 [00:05<00:05, 44.37it/s]
+Loading weights:  50%|████▉     | 221/443 [00:05<00:04, 53.24it/s]
+Loading weights:  52%|█████▏    | 230/443 [00:06<00:04, 52.37it/s]
+Loading weights:  54%|█████▎    | 238/443 [00:06<00:03, 51.69it/s]
+Loading weights:  56%|█████▌    | 247/443 [00:06<00:03, 50.17it/s]
+Loading weights:  58%|█████▊    | 255/443 [00:06<00:03, 52.88it/s]
+Loading weights:  59%|█████▉    | 262/443 [00:06<00:03, 50.89it/s]
+Loading weights:  61%|██████    | 270/443 [00:06<00:03, 47.31it/s]
+Loading weights:  63%|██████▎   | 280/443 [00:07<00:03, 46.65it/s]
+Loading weights:  66%|██████▌   | 291/443 [00:07<00:02, 53.37it/s]
+Loading weights:  67%|██████▋   | 299/443 [00:07<00:02, 58.22it/s]
+Loading weights:  69%|██████▉   | 306/443 [00:07<00:02, 55.47it/s]
+Loading weights:  71%|███████   | 313/443 [00:07<00:03, 40.13it/s]
+Loading weights:  74%|███████▍  | 328/443 [00:08<00:01, 58.46it/s]
+Loading weights:  76%|███████▌  | 336/443 [00:08<00:02, 48.56it/s]
+Loading weights:  78%|███████▊  | 346/443 [00:08<00:01, 49.75it/s]
+Loading weights:  81%|████████  | 357/443 [00:08<00:01, 51.40it/s]
+Loading weights:  83%|████████▎ | 367/443 [00:08<00:01, 57.24it/s]
+Loading weights:  85%|████████▍ | 375/443 [00:08<00:01, 58.78it/s]
+Loading weights:  86%|████████▌ | 382/443 [00:09<00:01, 50.88it/s]
+Loading weights:  88%|████████▊ | 390/443 [00:09<00:01, 52.90it/s]
+Loading weights:  90%|█████████ | 399/443 [00:09<00:00, 59.98it/s]
+Loading weights:  92%|█████████▏| 406/443 [00:09<00:00, 53.02it/s]
+Loading weights:  93%|█████████▎| 412/443 [00:09<00:00, 45.32it/s]
+Loading weights:  95%|█████████▌| 422/443 [00:09<00:00, 54.47it/s]
+Loading weights:  97%|█████████▋| 428/443 [00:09<00:00, 50.12it/s]
+Loading weights:  98%|█████████▊| 434/443 [00:10<00:00, 50.11it/s]
+Loading weights: 100%|██████████| 443/443 [00:10<00:00, 43.59it/s]
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00, 13.11it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:01<00:00,  4.77it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:01<00:00,  5.04it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+Fetching 21 files:   5%|▍         | 1/21 [00:00<00:03,  6.53it/s]
+Fetching 21 files:  48%|████▊     | 10/21 [00:00<00:00, 37.49it/s]
+Fetching 21 files:  86%|████████▌ | 18/21 [00:00<00:00, 44.23it/s]
+Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 43.06it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00, 13.06it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  6.90it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  7.14it/s]
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]
+Fetching 14 files: 100%|██████████| 14/14 [00:00<00:00, 1626.15it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (262337 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "30cada33d88bb0f5"}
+OP {"kl_from_fp32": "BF16", "model": "14B", "mean": 0.0004039157647639513, "median": 0.0002459792303852737, "max": 0.01618693768978119, "tokens": 4096}
+OP {"model": "14B", "gpu": "NVIDIA H100 80GB HBM3", "logits": [1, 128], "sha": "b3050dc9882b02d6"}
+OP {"model": "14B", "gpu": "NVIDIA H100 80GB HBM3", "logits": [1, 2048], "sha": "edeb6c6b78c974e3"}
+OP {"model": "14B", "gpu": "NVIDIA H100 80GB HBM3", "logits": [4, 1024], "sha": "9b89d058458dcb3e"}
+OP {"kl_from_fp32": "HB", "model": "14B", "mean": 0.0004901649663224816, "median": 0.0002937519457191229, "max": 0.015338408760726452, "tokens": 4096}
+OP {"done": true, "peak_gb": 56.2}
+exit=0 sec=112
+##### const 8B
+OP {"gpu": "NVIDIA H100 80GB HBM3", "arch": "90", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "620.70.10, 700.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/399 [00:00<03:54,  1.70it/s]
+Loading weights:   1%|          | 2/399 [00:00<02:37,  2.52it/s]
+Loading weights:   6%|▌         | 23/399 [00:00<00:09, 38.27it/s]
+Loading weights:   9%|▊         | 34/399 [00:01<00:07, 46.95it/s]
+Loading weights:  11%|█         | 43/399 [00:01<00:06, 53.23it/s]
+Loading weights:  14%|█▎        | 54/399 [00:01<00:05, 63.76it/s]
+Loading weights:  16%|█▋        | 65/399 [00:01<00:05, 62.56it/s]
+Loading weights:  19%|█▉        | 76/399 [00:01<00:04, 71.42it/s]
+Loading weights:  21%|██▏       | 85/399 [00:01<00:04, 75.36it/s]
+Loading weights:  24%|██▎       | 94/399 [00:01<00:04, 67.25it/s]
+Loading weights:  26%|██▌       | 104/399 [00:02<00:04, 64.78it/s]
+Loading weights:  29%|██▉       | 116/399 [00:02<00:03, 73.50it/s]
+Loading weights:  32%|███▏      | 126/399 [00:02<00:03, 70.57it/s]
+Loading weights:  34%|███▍      | 137/399 [00:02<00:03, 79.42it/s]
+Loading weights:  37%|███▋      | 147/399 [00:02<00:02, 84.25it/s]
+Loading weights:  39%|███▉      | 156/399 [00:02<00:03, 79.39it/s]
+Loading weights:  42%|████▏     | 166/399 [00:02<00:03, 75.82it/s]
+Loading weights:  45%|████▍     | 178/399 [00:02<00:02, 83.97it/s]
+Loading weights:  47%|████▋     | 188/399 [00:03<00:02, 80.25it/s]
+Loading weights:  51%|█████     | 202/399 [00:03<00:02, 77.32it/s]
+Loading weights:  54%|█████▎    | 214/399 [00:03<00:02, 76.37it/s]
+Loading weights:  56%|█████▋    | 225/399 [00:03<00:02, 80.18it/s]
+Loading weights:  59%|█████▉    | 236/399 [00:03<00:02, 80.55it/s]
+Loading weights:  62%|██████▏   | 247/399 [00:03<00:02, 74.71it/s]
+Loading weights:  65%|██████▍   | 258/399 [00:04<00:01, 74.49it/s]
+Loading weights:  67%|██████▋   | 269/399 [00:04<00:01, 74.58it/s]
+Loading weights:  70%|███████   | 280/399 [00:04<00:01, 79.58it/s]
+Loading weights:  73%|███████▎  | 290/399 [00:04<00:01, 70.84it/s]
+Loading weights:  76%|███████▌  | 302/399 [00:04<00:01, 80.39it/s]
+Loading weights:  78%|███████▊  | 312/399 [00:04<00:01, 82.65it/s]
+Loading weights:  80%|████████  | 321/399 [00:04<00:00, 81.82it/s]
+Loading weights:  83%|████████▎ | 330/399 [00:04<00:00, 79.98it/s]
+Loading weights:  85%|████████▍ | 339/399 [00:05<00:00, 77.38it/s]
+Loading weights:  87%|████████▋ | 347/399 [00:05<00:00, 66.56it/s]
+Loading weights:  89%|████████▉ | 357/399 [00:05<00:00, 70.79it/s]
+Loading weights:  92%|█████████▏| 368/399 [00:05<00:00, 69.58it/s]
+Loading weights:  95%|█████████▍| 379/399 [00:05<00:00, 75.36it/s]
+Loading weights:  98%|█████████▊| 390/399 [00:05<00:00, 77.71it/s]
+Loading weights: 100%|██████████| 399/399 [00:05<00:00, 68.77it/s]
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1484.41it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1741.79it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1534.76it/s]
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]
+Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1425.84it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (262337 > 131072). Running this sequence through the model will result in indexing errors
+OP {"balancing_constants": "1f4f9de2717d5c93"}
+OP {"kl_from_fp32": "BF16", "model": "8B", "mean": 0.000470595492515713, "median": 0.00029252516105771065, "max": 0.012614204548299313, "tokens": 4096}
+OP {"model": "8B", "gpu": "NVIDIA H100 80GB HBM3", "logits": [1, 128], "sha": "f8f871de93b5c725"}
+OP {"model": "8B", "gpu": "NVIDIA H100 80GB HBM3", "logits": [1, 2048], "sha": "556ebea77b97cc8b"}
+OP {"model": "8B", "gpu": "NVIDIA H100 80GB HBM3", "logits": [4, 1024], "sha": "99afa3cef7a50bd1"}
+OP {"kl_from_fp32": "HB", "model": "8B", "mean": 0.0005856549832969904, "median": 0.0003418722189962864, "max": 0.03628811985254288, "tokens": 4096}
+OP {"done": true, "peak_gb": 31.7}
+exit=0 sec=75

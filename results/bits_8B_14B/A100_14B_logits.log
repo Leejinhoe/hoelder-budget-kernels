@@ -1,0 +1,12 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]
+Fetching 14 files: 100%|██████████| 14/14 [00:00<00:00, 1635.07it/s]
+OP {"balancing_constants": "30cada33d88bb0f5"}
+[W1227 15:16:29.069609916 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 356515840 bytes (free: 43450368, total: 42405855232).
+OP {"model": "14B", "gpu": "NVIDIA A100-SXM4-40GB", "logits": [1, 128], "sha": "b3050dc9882b02d6"}
+OP {"model": "14B", "gpu": "NVIDIA A100-SXM4-40GB", "logits": [1, 2048], "sha": "edeb6c6b78c974e3"}
+OP {"model": "14B", "gpu": "NVIDIA A100-SXM4-40GB", "logits": [4, 1024], "sha": "9b89d058458dcb3e"}
+OP {"done": true, "peak_gb": 28.8}

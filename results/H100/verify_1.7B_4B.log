@@ -1,0 +1,68 @@
+##### gpu
+name, driver_version, memory.total [MiB]
+NVIDIA H100 80GB HBM3, 620.70.10, 81559 MiB
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+2.14.1+cu130 13.0 (9, 0)
+exit=0 sec=3
+
+##### layer
+OP {"gpu": "NVIDIA H100 80GB HBM3", "arch": "90", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "620.70.10, 700.00 W"}
+OP {"test": "against exact FP64", "values": 34078720, "bits_that_differ": 0, "largest_share_of_the_norm_budget": 0.998274}
+exit=0 sec=45
+
+##### funcs
+
+OP {"gpu": "NVIDIA H100 80GB HBM3", "function": "rsqrtf", "inputs": 4294967296, "sha256": "a652ce1a03e5ef34", "sec": 16.9}
+OP {"gpu": "NVIDIA H100 80GB HBM3", "function": "expf", "inputs": 4294967296, "sha256": "2838ce1e43aaa7ad", "sec": 17.0}
+OP {"gpu": "NVIDIA H100 80GB HBM3", "function": "silu_bf16", "inputs": 65536, "sha256": "7f43c941b6e541e2", "not_correctly_rounded": 17, "range_of_those": [-97.0, -89.0], "differs_from_torch": 0}
+OP {"gpu": "NVIDIA H100 80GB HBM3", "rsqrtf_ulp_from_correct": {"-2": 8, "-1": 2344391, "0": 13143086, "1": 1289731}, "scaling_exceptions": 0}
+exit=0 sec=37
+
+##### 1.7B
+OP {"gpu": "NVIDIA H100 80GB HBM3", "arch": "90", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "620.70.10, 700.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1815.72it/s]
+OP {"balancing_constants": "f492ec155c27fa99"}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+PASS  NVIDIA H100 80GB HBM3, Qwen3-1.7B, 1 x 128 tokens, 19,447,808 logits
+      here  83d4cfb24c72fccb
+      paper 83d4cfb24c72fccb
+PASS  NVIDIA H100 80GB HBM3, Qwen3-1.7B, 1 x 2048 tokens, 311,164,928 logits
+      here  bda275670eb6d1a7
+      paper bda275670eb6d1a7
+PASS  NVIDIA H100 80GB HBM3, Qwen3-1.7B, 4 x 1024 tokens, 622,329,856 logits
+      here  3e57215f23051518
+      paper 3e57215f23051518
+      log-probabilities that differ from the L4: 0 of 16,384
+PASS  NVIDIA H100 80GB HBM3, Qwen3-1.7B, generation log-probabilities, batch 8
+      here  f4377be93bf9fc12
+      paper f4377be93bf9fc12
+4 of 4 checks passed
+exit=0 sec=61
+
+##### 4B
+OP {"gpu": "NVIDIA H100 80GB HBM3", "arch": "90", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "620.70.10, 700.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1381.88it/s]
+OP {"balancing_constants": "b3e193ce902cd356"}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+PASS  NVIDIA H100 80GB HBM3, Qwen3-4B, 1 x 128 tokens, 19,447,808 logits
+      here  3ae8c1429e3c6ed3
+      paper 3ae8c1429e3c6ed3
+PASS  NVIDIA H100 80GB HBM3, Qwen3-4B, 1 x 2048 tokens, 311,164,928 logits
+      here  9c706edf17b18dd6
+      paper 9c706edf17b18dd6
+PASS  NVIDIA H100 80GB HBM3, Qwen3-4B, 4 x 1024 tokens, 622,329,856 logits
+      here  1558f3fb389bc442
+      paper 1558f3fb389bc442
+      log-probabilities that differ from the L4: 0 of 16,384
+PASS  NVIDIA H100 80GB HBM3, Qwen3-4B, generation log-probabilities, batch 8
+      here  81696b6108c5e68b
+      paper 81696b6108c5e68b
+4 of 4 checks passed
+exit=0 sec=65

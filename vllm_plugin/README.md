@@ -39,6 +39,9 @@ HB returned the same 8,192 tokens and log-probabilities on the L4 and the A100 (
 | Qwen3-1.7B | `94f8ff35dcdb6d35` | `70c909eef2b05c30` |
 | Qwen3-4B | `910a6302bddc4f24` | `d8768d0ff3ac4a22` |
 
+Qwen3-8B and 14B on an H100 (whole request 1.04–1.12), and their bits on A100, H100 and RTX PRO 6000:
+`results/vllm_inside_H100/tables.md` and `results/bits_8B_14B`.
+
 ## Notes
 
 - The scripts are those of the measurements. Paths and comments were changed for this repository, and `setup.sh` was put together

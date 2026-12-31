@@ -1,0 +1,11 @@
+OP {"gpu": "NVIDIA A100-SXM4-40GB", "arch": "80", "torch": "2.14.1+cu130", "cuda": "13.0", "driver": "580.82.07, 400.00 W"}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]
+Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1619.25it/s]
+OP {"balancing_constants": "1f4f9de2717d5c93"}
+OP {"model": "8B", "gpu": "NVIDIA A100-SXM4-40GB", "logits": [1, 128], "sha": "f8f871de93b5c725"}
+OP {"model": "8B", "gpu": "NVIDIA A100-SXM4-40GB", "logits": [1, 2048], "sha": "556ebea77b97cc8b"}
+OP {"model": "8B", "gpu": "NVIDIA A100-SXM4-40GB", "logits": [4, 1024], "sha": "99afa3cef7a50bd1"}
+OP {"done": true, "peak_gb": 16.5}
