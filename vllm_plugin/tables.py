@@ -8,7 +8,7 @@ for f in sorted((f for p in sys.argv[2:] for f in glob.glob(p+"/*.log")),key=os.
         if i<0: continue
         try: r=json.loads(l[i+3:])
         except ValueError: continue
-        if "gpu" in r: g="A100" if "A100" in r["gpu"] else "L4"
+        if "gpu" in r: g=next((k for k in("A100","H100","L4","RTX PRO 6000") if k in r["gpu"]),r["gpu"])
         r["GPU"]=g; r["file"]=os.path.basename(f); R.append(r)
 NM={"vllm":"default vLLM","vllm_bi":"batch-invariant vLLM","vllm_bi_common":"batch-invariant vLLM, L4 tile table","hb":"HB","vllm032":"default vLLM 0.32.0","bitexact":"BitExact (exact)"}
 def key(r):

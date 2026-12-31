@@ -1,4 +1,5 @@
-# Builds hb_paged.cu from the kernels in ../kernels by changing ADDRESSES ONLY (KV blocks of vLLM instead of one contiguous cache).  Every replacement must match exactly, so the arithmetic is unchanged.
+# Builds the first version of hb_paged.cu and its headers in out/paged_base (or the folder given); the files in this folder were extended after that.
+# It takes the kernels in ../kernels and changes ADDRESSES ONLY (KV blocks of vLLM instead of one contiguous cache).  Every replacement must match exactly, so the arithmetic is unchanged.
 import re,sys,os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","kernels"); rd=lambda f: open(os.path.join(R,f)).read()
 def sub(s,a,b,n=1): assert s.count(a)==n,(s.count(a),a[:90]); return s.replace(a,b)
@@ -31,7 +32,7 @@ a=sub(a,"const uint2* qg = reinterpret_cast<const uint2*>(reinterpret_cast<const
 a=sub(a,"x[i] = qg[i * 32];","x[i] = qg[(t0 + min(max(m0 + rg * 16 + i, p0), p1 - 1)) * H * 32];")
 a=sub(a,"const float iz = 1.f / Z[ri]; uint32_t* o = reinterpret_cast<uint32_t*>(O + (hb + row[ri]) * D);","if (row[ri] < p0 || row[ri] >= p1) continue; const float iz = 1.f / Z[ri]; uint32_t* o = reinterpret_cast<uint32_t*>(O + ((t0 + row[ri]) * H + h) * D);")
 import shutil
-W=os.path.dirname(os.path.abspath(__file__)); wr=lambda f,t: open(os.path.join(W,f),"w").write(t)
+W=sys.argv[1] if len(sys.argv)>1 else os.path.join(R,"..","out","paged_base"); os.makedirs(W,exist_ok=True); wr=lambda f,t: open(os.path.join(W,f),"w").write(t)
 for f in("hb_wide.h","hb_linear_wide.cu","hb_linear_few.h","hb_model_wide.cu"): shutil.copy(os.path.join(R,f),os.path.join(W,f))
 shutil.copy(os.path.join(R,"hb_attention.cu"),os.path.join(W,"hb_attention_base.h")); wr("hb_model_wide.cu",sub(rd("hb_model_wide.cu"),'"hb_attention.cu"','"hb_attention_base.h"'))
 wr("hb_att.h",re.sub(r"\bPV\b","AHEAD_V",re.sub(r"\bPS\b","AHEAD_S",att)))      # macro names that clash with variables of the decoding kernels
@@ -102,4 +103,4 @@ int hbp_reserve(int heads, int nb) { return hbd::scratch((size_t)heads, nb).C ? 
 '''
 P=sub(P,'}\n}\nextern "C" {\n','}\n'+P8); P=sub(P,"int KV) { hbp::psp<<<","int KV) { if (N > 64) { hbp::psp8<<<dim3(H + KV, (N + 63) / 64), 256, 0, hbs::stream>>>(Y, gq, gk, co, si, Q, KO, VO, ST, pos, slot, N, H, KV, (H + 2 * KV) * 128); RET; } hbp::psp<<<")
 o=H.replace("namespace hbp {","#define C0 0.12751743082459868f\nnamespace hbp {",1)+"constexpr int WPB = 8; typedef int64_t PT; typedef int64_t ST_;      // types of vLLM's positions and slot_mapping\n#ifndef LB\n#define LB 16\n#endif\nusing hb::NT; using hb::KR;\n"+"\n".join((nr,k1,k2,k3,k4,k5,a))+P
-open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"hb_paged.cu"),"w").write(o); print(len(o))
+open(os.path.join(W,"hb_paged.cu"),"w").write(o); print(len(o))

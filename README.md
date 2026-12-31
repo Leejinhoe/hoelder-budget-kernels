@@ -30,7 +30,8 @@ Time inside vLLM, default vLLM on the same GPU = 1:
 
 Every time is in [`results/vllm_inside_H100/tables.md`](results/vllm_inside_H100/tables.md) and
 [`results/vllm_inside/tables.md`](results/vllm_inside/tables.md). The H100 runs used kernels written for the Hopper
-generation. These kernels and the 8B and 14B constants are not in this repository yet.
+generation, [`hb_linear_90.cu`](vllm_plugin/hb_linear_90.cu) and [`hb_attention_90.cu`](vllm_plugin/hb_attention_90.cu). How to run
+them, and how to check the bits of 8B and 14B, is in [`vllm_plugin/README.md`](vllm_plugin/README.md).
 
 ## Check it yourself
 
@@ -72,9 +73,9 @@ A new GPU generation may not satisfy Assumptions 1 and 3 of the paper (exact ten
 | `kernels/hb_model_wide.cu`, `hb_wide.h` | integer conversion and the simpler linear kernel used on the T4 |
 | `kernels/hb_fused.cu` | normalisation, RoPE and SiLU fused with the conversion to integers |
 | `kernels/hb_model.cu`, `hb_linear_cutlass.cu` | the earlier kernels with groups of 128 (Table 6) |
-| `constants/` | balancing constants, one file per model, the same on every GPU |
+| `constants/` | balancing constants of Qwen3-1.7B, 4B, 8B and 14B, one file per model, the same on every GPU |
 | `apple_gpu/` | Metal version of the same specification (Apple M1, prompts only) |
-| `vllm_plugin/` | the kernels as a plugin for vLLM 0.35.0, with the scripts that compare it with default and batch-invariant vLLM; see its [README](vllm_plugin/README.md) |
+| `vllm_plugin/` | the kernels as a plugin for vLLM 0.35.0, with the kernels for the H100 and the scripts that compare it with default and batch-invariant vLLM; see its [README](vllm_plugin/README.md) |
 | `experiments/` | the measurement scripts as they were run; start them from the top folder, e.g. `MODEL=Qwen3-1.7B python experiments/t12_cross.py` |
 | `results/` | logs and arrays of the measurements, by GPU; `results/vllm_inside*` were measured inside vLLM, `results/bits_8B_14B` compares 8B and 14B on three GPUs |
 
